@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 05 Dec 2026, 15:52 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 05 Dec 2026, 19:55 IST
 **Why it is on the watchlist:** Score 6.9: 3M +24%, 6M +38%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,8 +14,7 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
 **Valuation:** PE 58.32904 | P/B 9.452972 | ROE 0.16541 | D/E 22.018 | Analyst target 889.2069
 
-## New headlines this run (2)
-- [general] [Meliá Hotels International, S.A. (0MKO.IL) Seasonal returns chart - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE80UHU3cnZmVUZyVi1zby1NZ0NIQnV6NW81S1UtbC1IeWhZVmNxZl9TMFYtZGh5cjk3N3ZSVm1LRUt5dWFMakVDUm1FMHdxb2lLQUd1YkZONVVmZnRDMkY5YkRSMkdtUQ?oc=5) - Yahoo Finance UK
-- [products] [IHCL Reports Q1 FY2027 Financial Results with Revenue Growth - https://safariindia.com/](https://news.google.com/rss/articles/CBMic0FVX3lxTE5uUmhtUGpYQXhhU01fc0xKcE5xOHpzaUdWblMzdFE0ZUNmcHBHem1jeDc2S0RDNjNTQkxPbXBLT29uZlVxQWIyWWxXMG9wSmNTcExReGwwTE1QNy1OUUNPZFRfaVlDVFZFVGxUaHJvYVZzaUU?oc=5) - https://safariindia.com/
+## New headlines this run (1)
+- [general] [Ankit Bagga Elevated to MS Chief Operating Officer at Ericsson - https://hrtoday.in/](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNER4X0NSSm9iVzhrWmx1SXdGcnFPUTdEZk8wMzB4ZHJyTjV0a01zMktNZXk1ZmlyRzhDYkk3UlJidlFVUHQzRlYzQkMtdFNIN05MZVlZYmxYZ1Y0enFqSlU5OWdCbHhXZGQyMWNIWlVNRVAxMjZoeXdVZjJxNk1WWkZwRVNvUU4tMEE?oc=5) - https://hrtoday.in/
 
 _Automated research, not financial advice._
