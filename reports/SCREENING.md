@@ -1,4 +1,4 @@
-# Nifty 250 screening - 05 Dec 2026 14:36 IST
+# Nifty 250 screening - 05 Dec 2026 14:43 IST
 
 ## Selected for tracking
 - **BOSCHLTD**: Score 9.9: 3M +14%, 6M +47%, fundamentals +3, news +2
