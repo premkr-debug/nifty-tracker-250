@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 05 Dec 2026, 19:55 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 06 Dec 2026, 08:02 IST
 **Why it is on the watchlist:** Score 6.9: 3M +24%, 6M +38%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Valuation:** PE 58.32904 | P/B 9.452972 | ROE 0.16541 | D/E 22.018 | Analyst target 889.2069
 
 ## New headlines this run (1)
-- [general] [Ankit Bagga Elevated to MS Chief Operating Officer at Ericsson - https://hrtoday.in/](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNER4X0NSSm9iVzhrWmx1SXdGcnFPUTdEZk8wMzB4ZHJyTjV0a01zMktNZXk1ZmlyRzhDYkk3UlJidlFVUHQzRlYzQkMtdFNIN05MZVlZYmxYZ1Y0enFqSlU5OWdCbHhXZGQyMWNIWlVNRVAxMjZoeXdVZjJxNk1WWkZwRVNvUU4tMEE?oc=5) - https://hrtoday.in/
+- [products] [IHCL Opens 256-Key Taj Yelahanka Bengaluru, Marking Its 400th Operating Hotel - Hotel Online](https://news.google.com/rss/articles/CBMirwFBVV95cUxOeDREcXNQTFFvaUpBd2V2M0pONVp6ZXZhdWZPMDZqNjZnVUVLbGhMb09kY0JKNWRZYXZMay1DLVk4cHhweGNfXzB4MEdmWnAtTkYydXFkWFllRHJ2d2s1MkR5U2ZYYTBDOThBWFdraWJ2cXBTZV9NaEZpdWxqMS1LVUpUMHNmU3VyWDRlWTRMemNIeFZTc1JBLTZPTFphRTBYZFRoZzBTUVpmS0JhT09r?oc=5) - Hotel Online
 
 _Automated research, not financial advice._
