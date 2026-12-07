@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 06 Dec 2026, 19:53 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 07 Dec 2026, 08:07 IST
 **Why it is on the watchlist:** Score 6.9: 3M +24%, 6M +38%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,9 +14,7 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
 **Valuation:** PE 58.32904 | P/B 9.452972 | ROE 0.16541 | D/E 22.018 | Analyst target 889.2069
 
-## New headlines this run (3)
-- [general] [Taj Falaknuma Palace goes solar: What’s being built at Hyderabad’s iconic heritage hotel? - NewsMeter](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzg4MVJXaUVHRjA5ejhBcl9DaExxR0tYdTdxS2ZjT3V0UG1YcUVNMEdsVmI1cngwcDEwUWtfYWR3NlJlWGxmYi15QmlGVWYzQzhRTUZ1RDJ5UmlwTTFnM1NXSko4VDVZTlZjLU5wX1RKc0xNenEtSmdGOW1FYU05N3l4eFNNaEtLcUVOTWNCYkdXTXVDTEFXbGNYU2M2OURiYS1Vb1F3emFFOFdpWTZNUl9VMmdpSkZNeGNfSHRjNnM?oc=5) - NewsMeter
-- [products] [IHCL Advances Sustainability Efforts With Solar Power Plant At - The Indian Hotels Company Limited (IHCL)](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNmxYanZMc1hhYUVxajBNNXRQeGlNQ3IybWQ5aWpac09fSV9vekl6R2RieFFhSHprWXoxbm1QMld2bk93UEkxZ3dGLUR2NEQ4UkFscTBMSXFfVkQ5ZFo3MjFFZTg5MDljZW5fVHV2cmFiUVQzTWpWblNoZ1NocG15VWlPZGo5Rlp6eWEzRjN0VlVyV2p5a1c2Um1CbXBJbjZrUXRESTQ1M1dzZnhYOXlwMGQ2SVFmYmx5WWJtOEtvNGxnR1NIVjdpWg?oc=5) - The Indian Hotels Company Limited (IHCL)
-- [results] [Chalet Hotels (NSEI:CHALET) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTEwxempXQUFkN1JBNjh2ZGxiNGVNdFE0Si1sRTlmUFBxV0JQTjlFWVlVXzNIemFrUGxTak8yZDA5R0RDTEl1bmVBMVptejJCbmgzai1vUFlISUtkaG92eXk0SjFJTC1rVFhQS200SU9PdzVNTk9CTk9RZGl4QzNFTFo2OEJ6N3dKc3NFVFlTMDU3QQ?oc=5) - Simply Wall St
+## New headlines this run (1)
+- [products] [Radisson Hotel Group Signs 10 New Hotels in India and Nepal - Indian Retailer](https://news.google.com/rss/articles/CBMiswFBVV95cUxPLWctR2pmNDhIZjFtei1xbkNCeHJoNWJwMG91MExnUGRWZDNyTFlndzFLT0dtbkFpckZPVGVfUEtRbUZIRWhBX2xjN3ZzMzJqSXVhZ3JGeU5PNEM4em5ZX1o4MFZMcFcxc2FBMkRuTm9lb25jRVhlREpraGgxcVpwM2RTdG1sb2JhenN3TlBZRGtKV2JmRnpnVEtxeVpzVEZMdUd4TjBEVVZpMnhqY0FkSVBNbw?oc=5) - Indian Retailer
 
 _Automated research, not financial advice._
