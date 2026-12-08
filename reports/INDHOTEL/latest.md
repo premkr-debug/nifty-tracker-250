@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 07 Dec 2026, 20:13 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 08 Dec 2026, 08:08 IST
 **Why it is on the watchlist:** Score 6.9: 3M +24%, 6M +38%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,7 +14,6 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
 **Valuation:** PE 58.396656 | P/B 9.46393 | ROE 0.16541 | D/E 22.018 | Analyst target 889.2069
 
-## New headlines this run (1)
-- [general] [IHCL Brings Renewable Energy to Hyderabad’s Taj Falaknuma Palace - Soul Of Hospitality](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTllCSGxrOUdBSU1IU1AxZk9FUjdua3N0MEhIa2Z3Y3ZDb2xSbUM3VjVVRzRXd045elR6UmlmMFVDT19CY3dfeEQzSmQyTHEydFJTRjMyaG9PWGZNWkFzTm1QUE1qNXplZDVaeUhSRUdQQllzQk52N1ZPVVVUa01jVjREUW50TGJrMnUxTURNN1VPNzZ0ODY0WWVXQ1E5S1BOZEQzTEdvS2xKYjBGdV8wR2xSX2VFRkJ6Nkpn?oc=5) - Soul Of Hospitality
+## New headlines this run (0)
 
 _Automated research, not financial advice._
