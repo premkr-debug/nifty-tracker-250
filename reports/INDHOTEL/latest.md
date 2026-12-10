@@ -1,18 +1,18 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 10 Dec 2026, 10:45 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 10 Dec 2026, 15:09 IST
 **Why it is on the watchlist:** Score 6.9: 3M +24%, 6M +38%, fundamentals +3, news +0
 
 ## Signal: **BUY**
-Score +6.0 (technical +3, fundamental +3, news +0 x1.5)  Confidence: low (no AI analysis)
+Score +4.5 (technical +3, fundamental +3, news -1 x1.5)  Confidence: low (no AI analysis)
 
-**Price:** Rs912.0  | 1M +2.3% | 3M +27.3% | 1Y +23.4% | 3Y +110.3%
-**Yearly returns:** {'year_-1_to_-0': 23.4, 'year_-2_to_-1': -4.8}  | Max drawdown 3Y -36% | RSI 64
+**Price:** Rs906.35  | 1M +3.8% | 3M +25.9% | 1Y +23.9% | 3Y +109.0%
+**Yearly returns:** {'year_-1_to_-0': 23.9, 'year_-2_to_-1': -4.3}  | Max drawdown 3Y -36% | RSI 56
 **Trend:** price above 200-DMA; 52W range Rs568-921
 
 ## Company
 The Indian Hotels Company Limited, together with its subsidiaries, owns, operates, and manages hotels, palaces and resorts in India and internationally. It operates through two segments: Hotel Services and Air and Institutional Catering. The company operates hotels under the Taj, Claridges Collection, SeleQtions, Atmanan, Brij, Tajsats, GATEWAY, Vivanta, Ginger, Tree of Life, amã Stays & Trails, Qmin, and Taj Sats brand names. It also provides trails, stays, restaurants, bars, clubs, spas, salons, food and beverages, and boutique services. The Indian Hotels Company Limited was founded in 1868 and is headquartered in Mumbai, India.
 
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
-**Valuation:** PE 58.876694 | P/B 9.51715 | ROE 0.16541 | D/E 22.018 | Analyst target 890.5862
+**Valuation:** PE 58.361237 | P/B 9.45819 | ROE 0.16541 | D/E 22.018 | Analyst target 890.5862
 
 ## New headlines this run (0)
 
