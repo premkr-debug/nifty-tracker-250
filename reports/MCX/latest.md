@@ -1,8 +1,8 @@
-# Multi Commodity Exchange of India Limited (MCX) - 11 Dec 2026, 16:32 IST
+# Multi Commodity Exchange of India Limited (MCX) - 11 Dec 2026, 20:39 IST
 **Why it is on the watchlist:** Score 6.9: 3M +25%, 6M +42%, fundamentals +3, news +0
 
-## Signal: **HOLD**
-Score +2.0 (technical +2, fundamental +3, news -2 x1.5)  Confidence: low (no AI analysis)
+## Signal: **BUY**
+Score +3.5 (technical +2, fundamental +3, news -1 x1.5)  Confidence: low (no AI analysis)
 
 **Price:** Rs4106.5  | 1M +13.3% | 3M +22.6% | 1Y +103.4% | 3Y +540.9%
 **Yearly returns:** {'year_-1_to_-0': 103.4, 'year_-2_to_-1': 64.5}  | Max drawdown 3Y -35% | RSI 76

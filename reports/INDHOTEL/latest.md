@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 11 Dec 2026, 16:32 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 11 Dec 2026, 20:39 IST
 **Why it is on the watchlist:** Score 6.9: 3M +24%, 6M +38%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,7 +15,7 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Valuation:** PE 59.25628 | P/B 9.603243 | ROE 0.16541 | D/E 22.018 | Analyst target 890.5862
 
 ## New headlines this run (2)
-- [general] [IHCL Hounoured For Customer Centricity And Service Excellence At The State Of Cx India 2026 - The Indian Hotels Company Limited (IHCL)](https://news.google.com/rss/articles/CBMixwFBVV95cUxOV1Y1bE9EQjBoSXcteFRodGVRN3pyU3ZlWHFnMXo3aU5GTlRvQUdQV2hZOVBxRlg1NzA0Rlh3bXBSckhqOXFwS21NWFVVZmp4QndmLXpOcExmVmRLQXVYVldINTVNRjY0MFlBQmVxUlhkcFB0eFh3Y1FhWWxUY2RLc3ZOeTNwaWlhOHdDdXBpcU04eWp5cUpQeHRzOF9NbVlkQ2VFV0tkRjZGOFhRWWVvbzUwNGhSemZNNVhmSHk5S0xob25PV3Qw?oc=5) - The Indian Hotels Company Limited (IHCL)
-- [general] [Celebrate The Season with IHCL’S Festive Trove and December Stay Offers - HospiBuz](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEpFTjV5aUtlU3FYUXJ1NzlaaVo1ZWNNeGdKOWJNTHVkcE9MbUNjNkhkTzJCb1R5QTM3eDNCcFJ2TXU5aWdsOVJfSDg4ZUFQU24wSU1QaHhzV2F0dk5HLUhwWGRTSTlBWmRBVEtVQjFKYVI1b2o3SkltRTRqVjdKRDZlai1xVUZMU1lzOF9ETXNWdTEzcC1ReDJWWGozczNqTlJ4cVJsNzV3cmNIU0VldFM3d1pVbnpseUpVcjdiQdIBvwFBVV95cUxQUEpFTjV5aUtlU3FYUXJ1NzlaaVo1ZWNNeGdKOWJNTHVkcE9MbUNjNkhkTzJCb1R5QTM3eDNCcFJ2TXU5aWdsOVJfSDg4ZUFQU24wSU1QaHhzV2F0dk5HLUhwWGRTSTlBWmRBVEtVQjFKYVI1b2o3SkltRTRqVjdKRDZlai1xVUZMU1lzOF9ETXNWdTEzcC1ReDJWWGozczNqTlJ4cVJsNzV3cmNIU0VldFM3d1pVbnpseUpVcjdiQQ?oc=5) - HospiBuz
+- [general] [IHCL Honoured For Customer Centricity And Service Excellence At The State Of Cx India 2026 - The Indian Hotels Company Limited (IHCL)](https://news.google.com/rss/articles/CBMixgFBVV95cUxNWDRubVN1c1phdGNwYkVmVlZXbEx3ZmNNUW40RHlEMW5STnB3Y1VTSE5pNW02YkRyUmV6YVoxLVNyUkZQMG1helhlYjhCQm10TWpwMFdudzA5Skl5VEhESHVyRHo2NVczT1F6ZDQ3S1V5VzV0cm1ad2ltRnhKb3p4N0NPMlFJZ2k1SGt4Ml9KdzV3RWpsTC1uZjFMN1FKNGg2TV93NTJJcVpVTWRfa1VlWTJTQ3piT1RWN1Z1WjdCbXFnN0Q3WHc?oc=5) - The Indian Hotels Company Limited (IHCL)
+- [general] [IHCL Opens Himalayan Woodcroft – IHCL SeleQtions in Himachal Pradesh - https://safariindia.com/](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6RVNCRHJQRTd6SWItMXBPdTlCa3ZWdi1xSzhienZhTEZQTkVrR1lVMEZtemlDVFM4ZUJENW41U25HdFNXR2RDSG11cElINVFSSGprM3kyMEV1WTVsN01pUzM1dENfUQ?oc=5) - https://safariindia.com/
 
 _Automated research, not financial advice._

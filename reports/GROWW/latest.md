@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 11 Dec 2026, 16:32 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 11 Dec 2026, 20:39 IST
 **Why it is on the watchlist:** Score 6.8: 3M +27%, 6M +27%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,6 +14,8 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Management:** Mr. Lalit  Keshre - CEO & Whole Time Director; Mr. Ishan  Bansal - CFO & Whole-Time Director; Mr. Harsh  Jain - COO & Whole-Time Director; Mr. Neeraj  Singh - CTO & Whole-Time Director; Kunalraj Singh Chhabra - Head of Investor Relations; Mr. Ashutosh Ashok Naik - Chief Compliance Officer
 **Valuation:** PE 55.165886 | P/B 12.658696 | ROE 0.28331 | D/E 0.661 | Analyst target 238.33333
 
-## New headlines this run (0)
+## New headlines this run (2)
+- [deals] [Billionbrains Garage Ventures Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit](https://news.google.com/rss/articles/CBMic0FVX3lxTE9MNW0xUWRVVVA1LTl5V1k4WGhSMzlRV1Jtakt4SVFEaVZENHkzUWZpWFFVVUVtVUNvQlhYaENNZURoUHViYUhHZmJ1NGdfOURMTm5yLWpzWlk4ZEZDa0FBTi0tMkgtVnRSdjJiYy1pdHdLTDg?oc=5) - NDTV Profit
+- [results] [Lenskart Solutions Limited (LENSKART.NS) stock price, news, quote and history - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUTnVzQUNRNk11R1pLUk9td09rZkdYY0FrN3BDWU5vbEVlYmJnalJPQjRYMXZKT0NyMFRkTEtBVldPN1FZYWpZQkJfWnVkdWVwTzVPcFpyamtYbjQ?oc=5) - Yahoo Finance Singapore
 
 _Automated research, not financial advice._
