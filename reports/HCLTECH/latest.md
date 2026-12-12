@@ -1,4 +1,4 @@
-# HCL Technologies Limited (HCLTECH) - 12 Dec 2026, 14:29 IST
+# HCL Technologies Limited (HCLTECH) - 12 Dec 2026, 16:10 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
 ## Signal: **BUY**
@@ -14,9 +14,8 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Management:** Mr. ChinnaSwamy  VijayaKumar - CEO, MD & Director; Mr. Shiv  Nadar - Founder, Chairman Emeritus & Strategic Advisor to the Board; Mr. Shiv Kumar Walia - Chief Financial Officer; Mr. Vijay Anand Guntur M.B.A., M.Sc. - CTO & Head of Ecosystems; Mr. Avishek  Chattopadhyay - Chief Information Officer; Mr. Ashutosh  Kaushik - Senior Vice President of Global Administration
 **Valuation:** PE 22.098978 | P/B 5.551216 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
-## New headlines this run (3)
-- [general] [Tech Mahindra Limited (TECHM.NS) stock price, news, quote and history - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fV1VGV1FJQmhjQ1J2ckJMendhX3ZfaGZqb0JsOUpOSm5GMGF2bndxOTFQY2dNalZzMkFVUmpQV3RhRzNIUURSRTA3ZTBrMmJ6d29RMHVpUQ?oc=5) - Yahoo Finance Singapore
-- [general] [LTM Limited (LTM.NS) stock price, news, quote and history - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sZGVadEZ3NUFXeG1TakNyQXFNWUZndGtqa2VIUTZ5MGFPejEzekpLZmdrb3JZM05yVXdHLU1jc24tRTh0MXFzUGw0ZHJEZHMtal9uMw?oc=5) - Yahoo Finance Singapore
-- [products] [ACME Solar (NSE:ACMESOLAR) Expands BESS Capacity at Rajasthan FDRE Project: Key Details and Investor Insights - Kalkine Media](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY2dHeDRYQjdVdWpPUXZrNGZweENFTHZxcWM5SWFTZks0aVR6OVlTQldsUFpGOHZBc0YycDZaMlN6MXlfSFJOTTRJeElVamNfd0Z5OWVlT29uRVUtQlZsaGlWUUhEeGhlQ094Yk9NaDRQN2s3VERlVU83SHNkME83VEVYd0lCcUZFd0VTUTYzUjJ6SEVEcVFUdGtHMjVGbkhGcC1pQkR4UUZlMEZaQmVpYThjNFEtZmpMYjBqUWZHMzFoV3ozNXo3eldDYm9iMnVBcklvOC1ZMWpoN3ozbm5nNUJPMFlJeWc?oc=5) - Kalkine Media
+## New headlines this run (2)
+- [deals] [IRDAI Approves ICICI Prudential Mutual Fund's Acquisition of Up to 9.95% Stake in HDFC Life (NSE:HDFCLIFE) - Kalkine Media](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSERCSjBjcjZnU1JwVDgwQ3kwZExqcEU0MjdZNlh1bEcwRE10bkdXdlFwV1RDV3hLVlRoTi1fY0EyZ0lnanR0YUI2WDJOS0ZyQy16Y2hiOHhJZ2VxS29pb2xJWWVSZWVTbGk4b0p2ZEtTQ2F6QWRlS3BMLVBTTzM1dkM2dUtiTFlTcW5ndU15QXFEM0NwNHFvRXAzcjRJdFVBZDN2a3dTMElFVGtMTUFxWVA2NGFVcGo0RVV2OWUwVmxUQ04zZTF1WmdYUjhReENDMFdaZDJ3OGFOMUNyd1cyMg?oc=5) - Kalkine Media
+- [management_regulatory] [ARSS Infrastructure Projects Limited Updates Authorized Officials List for Disclosure Under SEBI Regulations - Kalkine Media](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNFhMaDd5blhzN2tNamR5ZE1LLTJ5dXhBRUhtQ0tuQ3F2NzN5cmJLR0NoTkV1Q2p5eDczeDgxQWdWd0F4RUFublZjT2wxMVBydGxiM3hkUmdlMkc5bmhwazFGQ01qallwaTJlUXRTUlE4ZnhIZWFuQWdrejRrME95RXo0NkpJZjE4dFUtcUpvMElfY0g0X1pzU3RDZnV3TlRzYlU0UXVBUkdnVkduVVAxX1YwajNLVVhxNWF4cmN4cmFSTUZadzFScVRSTVAyNEZqNXQwSnNfMjhiZDNRYlNVaXdJTjRoeFVFV3Bn?oc=5) - Kalkine Media
 
 _Automated research, not financial advice._
