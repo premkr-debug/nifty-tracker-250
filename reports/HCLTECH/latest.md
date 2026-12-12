@@ -1,4 +1,4 @@
-# HCL Technologies Limited (HCLTECH) - 12 Dec 2026, 16:10 IST
+# HCL Technologies Limited (HCLTECH) - 12 Dec 2026, 20:14 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
 ## Signal: **BUY**
@@ -15,7 +15,7 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Valuation:** PE 22.098978 | P/B 5.551216 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
 ## New headlines this run (2)
-- [deals] [IRDAI Approves ICICI Prudential Mutual Fund's Acquisition of Up to 9.95% Stake in HDFC Life (NSE:HDFCLIFE) - Kalkine Media](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSERCSjBjcjZnU1JwVDgwQ3kwZExqcEU0MjdZNlh1bEcwRE10bkdXdlFwV1RDV3hLVlRoTi1fY0EyZ0lnanR0YUI2WDJOS0ZyQy16Y2hiOHhJZ2VxS29pb2xJWWVSZWVTbGk4b0p2ZEtTQ2F6QWRlS3BMLVBTTzM1dkM2dUtiTFlTcW5ndU15QXFEM0NwNHFvRXAzcjRJdFVBZDN2a3dTMElFVGtMTUFxWVA2NGFVcGo0RVV2OWUwVmxUQ04zZTF1WmdYUjhReENDMFdaZDJ3OGFOMUNyd1cyMg?oc=5) - Kalkine Media
-- [management_regulatory] [ARSS Infrastructure Projects Limited Updates Authorized Officials List for Disclosure Under SEBI Regulations - Kalkine Media](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNFhMaDd5blhzN2tNamR5ZE1LLTJ5dXhBRUhtQ0tuQ3F2NzN5cmJLR0NoTkV1Q2p5eDczeDgxQWdWd0F4RUFublZjT2wxMVBydGxiM3hkUmdlMkc5bmhwazFGQ01qallwaTJlUXRTUlE4ZnhIZWFuQWdrejRrME95RXo0NkpJZjE4dFUtcUpvMElfY0g0X1pzU3RDZnV3TlRzYlU0UXVBUkdnVkduVVAxX1YwajNLVVhxNWF4cmN4cmFSTUZadzFScVRSTVAyNEZqNXQwSnNfMjhiZDNRYlNVaXdJTjRoeFVFV3Bn?oc=5) - Kalkine Media
+- [general] [HCL Technologies Files BRSR, Schedules 34th AGM on August 12, 2026 - scanx.trade](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYXF3bU1DSTNNMlR6VEk5TDIyNVdHYUhxVndQRVNBVVB2ZTBWT3k3bmNKZGQtbVRBOGVKRXdWTWF2aDJRNzZ4R3R2czJaSlZFWU5oMHBOQi13MGJMOVFOWU9rMXk2ZmJISXk3bFJ5bENRamN4WXU5MUlXNTFVMG51cnQxVFRNNEJrNGI2VjNuVkRiazU4V0xTdENfdjk4M1BQRDFnX0NUMmpaS00tWng3SGVrRFZXdktGcXNDYzlWN2tqRnh2X1pxSVhXV0c5X3Y4VUtnbk9DTmY4aWpT?oc=5) - scanx.trade
+- [deals] [TCS Secures BIS Contract to Transform Manakonline Portal with AI-Driven DigiBOLT Platform - Kalkine Media](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaXYyOEoyaWFkb0RmcW8xYXdRMXlIaTA4bFkwOXZ0US13Zl9tRzh4YWMzcG5qZk10bmMzMmhlRVFSVXdxQ3RQSElBeUtkVVp2LWFfZkppSExyRGlKVHZuUGlkcnZXS25zSFdCamU2cmZxODZrd3N5VEx2R2ZQOFl6cEU2RWRQUVRiLXpiN2lmSjNHc1FPSzVFOWE1TVhZcTRIMTJRUEM3Yl9KV1VxNjBlTl9sd3RKTVUyZXg3bDBsSEVPSkswc3NQb3FaQXM1VC1sYnc?oc=5) - Kalkine Media
 
 _Automated research, not financial advice._
