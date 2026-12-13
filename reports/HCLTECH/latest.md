@@ -1,8 +1,8 @@
-# HCL Technologies Limited (HCLTECH) - 12 Dec 2026, 20:14 IST
+# HCL Technologies Limited (HCLTECH) - 13 Dec 2026, 08:49 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
 ## Signal: **BUY**
-Score +5.0 (technical +3, fundamental +2, news +0 x1.5)  Confidence: low (no AI analysis)
+Score +6.5 (technical +3, fundamental +2, news +1 x1.5)  Confidence: low (no AI analysis)
 
 **Price:** Rs1536.1  | 1M +11.2% | 3M +26.0% | 1Y -2.9% | 3Y +25.6%
 **Yearly returns:** {'year_-1_to_-0': -2.9, 'year_-2_to_-1': -7.9}  | Max drawdown 3Y -45% | RSI 68
@@ -14,8 +14,9 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Management:** Mr. ChinnaSwamy  VijayaKumar - CEO, MD & Director; Mr. Shiv  Nadar - Founder, Chairman Emeritus & Strategic Advisor to the Board; Mr. Shiv Kumar Walia - Chief Financial Officer; Mr. Vijay Anand Guntur M.B.A., M.Sc. - CTO & Head of Ecosystems; Mr. Avishek  Chattopadhyay - Chief Information Officer; Mr. Ashutosh  Kaushik - Senior Vice President of Global Administration
 **Valuation:** PE 22.098978 | P/B 5.551216 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
-## New headlines this run (2)
-- [general] [HCL Technologies Files BRSR, Schedules 34th AGM on August 12, 2026 - scanx.trade](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYXF3bU1DSTNNMlR6VEk5TDIyNVdHYUhxVndQRVNBVVB2ZTBWT3k3bmNKZGQtbVRBOGVKRXdWTWF2aDJRNzZ4R3R2czJaSlZFWU5oMHBOQi13MGJMOVFOWU9rMXk2ZmJISXk3bFJ5bENRamN4WXU5MUlXNTFVMG51cnQxVFRNNEJrNGI2VjNuVkRiazU4V0xTdENfdjk4M1BQRDFnX0NUMmpaS00tWng3SGVrRFZXdktGcXNDYzlWN2tqRnh2X1pxSVhXV0c5X3Y4VUtnbk9DTmY4aWpT?oc=5) - scanx.trade
-- [deals] [TCS Secures BIS Contract to Transform Manakonline Portal with AI-Driven DigiBOLT Platform - Kalkine Media](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaXYyOEoyaWFkb0RmcW8xYXdRMXlIaTA4bFkwOXZ0US13Zl9tRzh4YWMzcG5qZk10bmMzMmhlRVFSVXdxQ3RQSElBeUtkVVp2LWFfZkppSExyRGlKVHZuUGlkcnZXS25zSFdCamU2cmZxODZrd3N5VEx2R2ZQOFl6cEU2RWRQUVRiLXpiN2lmSjNHc1FPSzVFOWE1TVhZcTRIMTJRUEM3Yl9KV1VxNjBlTl9sd3RKTVUyZXg3bDBsSEVPSkswc3NQb3FaQXM1VC1sYnc?oc=5) - Kalkine Media
+## New headlines this run (3)
+- [general] [Tech Mahindra Limited (TECHM.NS) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xSml0MEhfcXpNU3prTURVQ1BMdFYzM2hxQ2RSZmlnMXMzN2ozUlFuVmhNdkItMHRvbHNEM2Q0MG50RkZnT0JJUHg1d3djVEs0Tm5jQXZXTQ?oc=5) - Yahoo Finance Australia
+- [general] [Navin Fluorine (NSE:NAVINFLUOR) Announces Postal Ballot for 1:2 Stock Split Approval - Kalkine Media](https://news.google.com/rss/articles/CBMixgFBVV95cUxOV1JqRlhBTUdqeXNISlJDSEVKWDdDc01PVUxaT3RrY2EzR05EcnhPa05nS1RtV1BnUmJnSUZaQWF4SVVndTFLRUpKMDlwWkNjMFFBVVF4cWtkVHl4ZUJ2MWtfcC1sMjYxZ1pMSWVrcl9YZEhpMzdVT3B1OHliMW5LQ1I5Qkk2eHkweWtaTU9pdkdsdzBiWXlfRVhiUjVjNlpOdUNTbGttYmZQNWZMNE5VdUFjanl6U3B5UVNlLVZrZ1Vod3FyYUE?oc=5) - Kalkine Media
+- [results] [Hewlett Packard Enterprise (NYSE:HPE) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMihgFBVV95cUxNMG4xUmUtYzhmYk9mSVdxOG9LaldNVmd5WExQVm0zbTFaTVFXMWxXbEJ4enl6T0pNNXR3R2JDSnpQS21VdzN2a2RiQ2lHX1hBc05oajR5M05EWUlSOUUwRk5TczJTcnNKN3IxUmhTTTh0QWItbmRmMHAxMTJzZk15RDVLa2pFUQ?oc=5) - Simply Wall St
 
 _Automated research, not financial advice._
