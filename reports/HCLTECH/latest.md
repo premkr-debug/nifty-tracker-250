@@ -1,4 +1,4 @@
-# HCL Technologies Limited (HCLTECH) - 13 Dec 2026, 16:21 IST
+# HCL Technologies Limited (HCLTECH) - 13 Dec 2026, 20:15 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
 ## Signal: **BUY**
@@ -15,8 +15,8 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Valuation:** PE 22.098978 | P/B 5.551216 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
 ## New headlines this run (3)
-- [general] [SML Mahindra (NSE:SMLMAH) Announces Rights Issue Allotment Details - Kalkine Media](https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0FNX3FtQ2RCZHM3clNRUU04MHQzc2IydFNmNTFlMUJsaUt2NWlXc2F2LXV4YWVjU19aeDJrR3EzS29rX180OGVkZGZPX2FRWUNVNDVpd3lqNXRKbXlNb1pzQjZOekxMZXNCZGZ1bFF2M1EzckItRHIxa1puTUZmVmZmM3dIaTRHdy1TLUQzMVpNSGp0bHdIV0M4cGtFRnhoT0Y0ZlJzRmRUanZsWVdZ?oc=5) - Kalkine Media
-- [general] [HFCL Schedules Two-Day Institutional Investor Plant Visits in Hosur and Hyderabad - Kalkine Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxNd2N1RmdwYVZpRGFaVWxBUk5oVjZvNGp2bUV5andKeUZpVGQ2Q3hmOGw4NF9hbmRoM1UyZ2hXYmF0RTFzcUpNYlYtT0tsaUlHcWxWV01CaXVBU2JKT01rdVBUcENUUnNHRElzc0FTLWxvVWdtem44MVc0NXN1TGVLT0hIRWVIaXZsRldxMlRaT2d5a3ZRZlg1Zm9RWlV4LUtYM3hDRXFXVGVvNHdIMXI1S2ZqV2pDZW91aEx1Zi15TFFGeWl1bkYw?oc=5) - Kalkine Media
-- [management_regulatory] [PDS Limited (NSE:PDSL) Reopens SEBI Special Window for Physical Share Transfer and Dematerialisation - Kalkine Media](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT1JGeXQtQVZDdXZlYVhwaUdGaTRqWi1sVkhqbGVVTjQwRUhnWnpvLVJhSGVYM3Jlb0xNN01PVDc3ajZmSF9MNUkxOGZVeXp3Zk9mcW1HMGk0eUZNZ3pjTkFXM1lMakpWZHhrYjkyLTlFb2JYLUJfMEkwa1I1cVgwODRyb2RHZkszM1FQZ1JqX0FJMC1LNnp6SlI0MGU0aFRlVXp2dVNCVndtcmYtSGd5WjFuUDU2SlRkVGV5eFk1NC1wRThNN01DdmFVVHhZNXVEanZ2UHZQYnBFQUl3?oc=5) - Kalkine Media
+- [general] [Shree Ram Proteins (NSE:SRPL) 18th AGM Outcomes: Key Decisions and Updates - Kalkine Media](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWE4WElXeE9xTkR4MlBQeC05SmZURE9sTWRUZFJoa3hKa1Zyb2ZQdXJSWXZjY3F6S2owdUdSX3VzYU55RVJDR1g5X3NnSmdGRExMdTlPRnJMckhoajhBTFlSVXBPOVRTWkhJeV9FdmItYjdwdWtSMzM2YkRUZkpic2JQVC1ESFh6ZEx0aFdBNnZIUW9aQUZ0X2pyNHJnc21zMm9teUtGdGVlMmpkZkpSWDJCMmwxOUgy?oc=5) - Kalkine Media
+- [general] [Rajesh Exports (NSE:RAJESHEXPO) Complies With SEBI's Structured Digital Database Rules for FY27 - Kalkine Media](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRmJhRzVLb2VFaFczM3NqZWNfVEFXMExkM2dfd1hDVU5nTjhFSGlrdGZCdjduY1c5aEV3dVZqcmRwcjRlOXFjWHdlZ0EyVzNFSDR2QjFFWDJKSzBScVY3Mk1CU3NSUUVpOGFSSnRHMUczUHR0ZzdiS3ozYnd3OHJqMXE0X1ZTbzdlVlM5R1RnRUE4UC12MGZNeGRZM21qSkhGUWxRMHdBTXFkbXZYYkZ0dkhRcUxNNm9fNzVqV0ZCcjBJczItbUgxR2VLVmxicXdpcGcxSw?oc=5) - Kalkine Media
+- [general] [RBL Bank Allots 2,87,949 Equity Shares to Employees Under ESOP Scheme on December 11, 2026 - Kalkine Media](https://news.google.com/rss/articles/CBMizwFBVV95cUxPLW9aYTM0eHhzLWNUbGZxNUhCdy1lZlYzMHdEZjE3Sk52eGdYeHJITUxoamZLZ2xZTUpHNVUwMHpFb0ZKNGVnVjJVYkpkalUzQkxTdlg1N2JNNFJzZ25YRkVUejBTbTEtdkZnejZHb2R4WTFvVXFncEhJNDFHNjRQTU80eG91NkhGMXEwVW0xQ1EwcmtucXZ3UTZ0RjNyTjBzaHRVOC1HNTlKZ3ZTMG5YSUdVa09FTmVsQU1yTzI4cHA2NGFLNnAtdEl5TmxUbkk?oc=5) - Kalkine Media
 
 _Automated research, not financial advice._
