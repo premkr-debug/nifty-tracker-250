@@ -1,4 +1,4 @@
-# HCL Technologies Limited (HCLTECH) - 13 Dec 2026, 11:05 IST
+# HCL Technologies Limited (HCLTECH) - 13 Dec 2026, 14:47 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
 ## Signal: **BUY**
@@ -14,11 +14,7 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Management:** Mr. ChinnaSwamy  VijayaKumar - CEO, MD & Director; Mr. Shiv  Nadar - Founder, Chairman Emeritus & Strategic Advisor to the Board; Mr. Shiv Kumar Walia - Chief Financial Officer; Mr. Vijay Anand Guntur M.B.A., M.Sc. - CTO & Head of Ecosystems; Mr. Avishek  Chattopadhyay - Chief Information Officer; Mr. Ashutosh  Kaushik - Senior Vice President of Global Administration
 **Valuation:** PE 22.098978 | P/B 5.551216 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
-## New headlines this run (5)
-- [general] [Prime Focus (NSE:PFOCUS) Updates Share Transfer Agreements: Key Implications for Investors - Kalkine Media](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTFdmUEV0TTdCSWtBWkJHRHRKUG1RVGtEZGpqQ3JFTDNiR1N4a1BYc1h4azdrRWF0WlIyQVZCc2haaGpsSTFaYlhqaVpUVnNOVWpucTY5dVNjbGNaS0puUDdrVUp5S1o0dTNvUURsalZ3RHZLaUdjUzNQMERsSnRXUWJNVTZiU2d4QmNmckhoaFBxTnpPOF85T3RvalRwcjJOd211YjItckUweHJWRm1FQ2Q1VUZ1emItLVh6QUtzUUVZWTg5aG9PeF95TUFhQQ?oc=5) - Kalkine Media
-- [general] [Samvardhana Motherson (NSE:MOTHERSON) Confirms Investor Meetings Scheduled for Late December 2026 - Kalkine Media](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDhaTnRIQVRBYVlnX2F2X0tYZTRMcHhmNU82Y0RpTTRReXdwaGxMVDdta0VPRTU2bnNqRnFiWEZ1VE1PRGpDSVhNdHZnb3FCcVI1MGp4QWZ4M0FZYXh4RnFkSUNpLS1IeFAtS3ExbEpnLW9pUlNXVmZNQ0tjNjBCVXNvY3ZNVE1UdXpiZnE2SEdJQVZzV2ZFZThiR1dJT1VILURzRk9DYnFVUzRHMkR2NmtNRDdsdmZpenRuMVI2bU5OZVVjTHBHNjUwanFKS0gyOXhQYU9MY2Y?oc=5) - Kalkine Media
-- [general] [Global Health Limited (NSE:MEDANTA) to Host Analyst and Investor Meeting in Lucknow on 17 December 2026 - Kalkine Media](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMjJrWDlUUS1EdE9rM0VJSkZDLXY1dmZqTEQxenNObXBxdlVjQ1lXSUlzSW1iSGNwOFZyRWJ5NU1HTzNhbnZlNDVFRXZOd3cwVTJ0aVZ3NWljU0tvMkIzX2djelFTdFRlREhsbDBSSG1HaVlpOW5MMXVQTzE0Zlc0dmh4b3VkTkYtWnNoMkEyQVJrdFNzYjVUUnBDMFNySm1zenVkdXU0SFh2dkVYcmZ6UUxKS09sTTJVU0k1Qm4yYXhSQ0ZxalVMdmpJX0VmZWZMVFFFQ3M1VHFOd2JhSTZOVA?oc=5) - Kalkine Media
-- [general] [Kaya Limited (NSE:KAYA) Secures Listing Approval for 18.24 Lakh Preferential Shares - Kalkine Media](https://news.google.com/rss/articles/CBMixAFBVV95cUxNdXVmX2xOZ09BYzFydUQ0TUE0Q01WZ1ZlN0hmbElESW5vMGtoSVlMNGMtVklFaFFoVklXV1hxaHJTdnVyVFJHMU9Zem5YMjRRQmczaDctLTN1dm9sVnhlUmRsZmVkOFNaYUdLOUhJMmNhQjFEakk0eUZOQnc2WkpBUk9EVEJoam1nanljdXItdE00YW1WS3hMTFNVNlpTSk9YSi1ydXM5S3Bzemhkc3F2OGNYZVFwSG1NQ01xNkF3VWFTLVJi?oc=5) - Kalkine Media
-- [management_regulatory] [SEBI Approves Transfer of AIF Management from 360 ONE Portfolio Managers to 360 ONE Alternates Asset Management - Kalkine Media](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMXpicm43cGpjV2lRVkdnNk9fQnJ2LUZ6My1qYlJOTVdIcFA1UnhRdDNkT0JicmhDZmRZMjhMNVVndEZSZTE0b0MwbWd4XzFlTERHeXMtSmJyYmJobHRKRlVRa1l1dWVhX0hpb3otSDgxcExqVEhWY0NhNTV4OEUwdkQxNGE2ZjNUUlhrRW14OWtGckFTUFpRNkNDcmMwTURJVy1YcGpHZFFUMTVaN0pSallfeFloVWVWYW1ENVdWcVNLVEU0cGMzUjRGd3g2ZE5yYjBEb1V1aVlETWFJTjNBM1pkLU5WcXNNQjEwN21qYw?oc=5) - Kalkine Media
+## New headlines this run (1)
+- [general] [Shree Ram Proteins (NSE:SRPL) 18th AGM Outcomes: Key Decisions and Resolutions Explained - Kalkine Media](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTHIwako1N2hlbkt6M1liTWFLdXN5SUY1ZUFLLTVRS24tQzZ5MVJlLWo1LU1YeGF6WkFWYjBTY2JTRnpzZU8xUlZlbGp4YXFFbVAweHh2UmU1LW52VGdXY2tic3dQN1QzaGR6NTVNX2pXd0tNLWhEN1NpRkFSV1g3Y1dCMFlRaXA2YVBrRi03N2o1MVlEV0Q0alZ0WVB1di13WjZtUnhTNE9wV1pxamJmS0lvOXhJcl9WU2FvMjFNdEdJZFpVVmdKcUIxSQ?oc=5) - Kalkine Media
 
 _Automated research, not financial advice._
