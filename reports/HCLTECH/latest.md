@@ -1,4 +1,4 @@
-# HCL Technologies Limited (HCLTECH) - 14 Dec 2026, 16:56 IST
+# HCL Technologies Limited (HCLTECH) - 14 Dec 2026, 21:00 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
 ## Signal: **BUY**
@@ -14,8 +14,7 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Management:** Mr. ChinnaSwamy  VijayaKumar - CEO, MD & Director; Mr. Shiv  Nadar - Founder, Chairman Emeritus & Strategic Advisor to the Board; Mr. Shiv Kumar Walia - Chief Financial Officer; Mr. Vijay Anand Guntur M.B.A., M.Sc. - CTO & Head of Ecosystems; Mr. Avishek  Chattopadhyay - Chief Information Officer; Mr. Ashutosh  Kaushik - Senior Vice President of Global Administration
 **Valuation:** PE 22.50333 | P/B 5.4966474 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
-## New headlines this run (2)
-- [products] [Relaxo Footwears (NSE:RELAXO) Announces Analyst Plant Tour at Bahadurgarh Facility in December 2026 - Kalkine Media](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNS1lsWklER2tzVXFLaTFvX0x2MEdlU3RJREdaQ2tWTHBHSm5MN2dTLU0ta2d2WDdNb0ZUZFpCMndDYjhveHBSeVB1WkZTcnZsWUNYeDJDdkxjeVFwa3JtX0NvcTRza2ZCQTRlOUJibmdYRWNQcWFfWFpTT1d0MVpKMktNYTIyQlZjTldmaUhBcGRjNVpJc3ZTeGlHblFRaHBaNjc3TnVIdWhLVUMyVE5zS2VMWTJGWFlMdFUyQWxianNnZDFBYllVWWVTWWRUQkx4bU00cXFhNFQ1ekU?oc=5) - Kalkine Media
-- [management_regulatory] [Skipper Limited Appoints Sushil Kumar Beriwal as CEO of Infra Division Effective December 14, 2026 - Kalkine Media](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVF9ZQzBBd3hmdHc4MHJIQ1k2dWd2RVFCZzlCYVgtSkRvUERIUWlLWktXdENkUlhSbXkyU1Ryd2EwcERXTDgzZ2gzc25rTW96cWZabWtIRGlPSDkwdVJKSGlLMGtNUDRVbFZaYXk5ekliWXh5aUVUNXhOX3VQY1BTTEtQUk1ESGthWF9OY0FpLThTR2N2SDYwS052TExCcTJDQ19IbGVWZkJYMzlFci1OOFBmOTdYTnhFQ2ZSZTFHNUU0NmNXd2s3R1p3NzRaV0VhcEZDZnNDQ3R1Y2My?oc=5) - Kalkine Media
+## New headlines this run (1)
+- [general] [Global Managed Infrastructure Services Market to Reach USD 129.5 Billion by 2033 at 8.5% CAGR | Metastat Insights - openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQQUNSM1JweGdTajI4UDl2ZVNJN1M2cWk1QlFVRVg4SV9fWlZyQU80aEp6ckt1VFhvbGlSR1AycDRMUU5NMWU4NkdUMXVSUWpjMkpLdngxYkh5UVFNdWQzU3hYOU0xMDVYV3lhZlVIWmNLeUhObnprcDkwRUMtTE83S3RZTDMtcS1ZbEFkRmhadXlqQlJiSFUteFhB?oc=5) - openPR.com
 
 _Automated research, not financial advice._
