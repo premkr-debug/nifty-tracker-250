@@ -1,4 +1,4 @@
-# HCL Technologies Limited (HCLTECH) - 15 Dec 2026, 16:34 IST
+# HCL Technologies Limited (HCLTECH) - 15 Dec 2026, 20:43 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
 ## Signal: **BUY**
@@ -14,8 +14,6 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Management:** Mr. ChinnaSwamy  VijayaKumar - CEO, MD & Director; Mr. Shiv  Nadar - Founder, Chairman Emeritus & Strategic Advisor to the Board; Mr. Shiv Kumar Walia - Chief Financial Officer; Mr. Vijay Anand Guntur M.B.A., M.Sc. - CTO & Head of Ecosystems; Mr. Avishek  Chattopadhyay - Chief Information Officer; Mr. Ashutosh  Kaushik - Senior Vice President of Global Administration
 **Valuation:** PE 22.618732 | P/B 5.524835 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
-## New headlines this run (2)
-- [general] [Infosys Limited (INFY) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GaHBMWV9lMjZlRloxbDZHbW5uRHI3NXMyUHE1UDFXVFRzYnBBeHFmenFIck9teHR2Zlg5YlRDQkpfZWVUT1A1V25RbUVDT0YzMlE?oc=5) - Yahoo Finance Australia
-- [deals] [HCL Technologies partners with BITS Pilani to enhance education for TechBee initiative - Business Upturn](https://news.google.com/rss/articles/CBMixgFBVV95cUxQbEJWUkc5ME16NlVaN29jdk9vMlNqS1JsdG5HRXVyTlpHVFFwcnVkMWJMcHRIMHd3cXRVX1djejZ6dDVSTEN2YlQ4OUNNdjBJeUJFd1NzVVFtMmZtdjJzWnNuVXFnVzh1MHh1dnpJdmpLcXA2bG1NWXgtZ0Q2djJLOUdwSGV6QllSUnk4dkoxUm02WFVCRWxpUzlBM2NaZGxEQl9FMGN5SnBiMVdNQmJ3UjRjVnZmZHBWSUJmcXdtaXRkV0d1R2c?oc=5) - Business Upturn
+## New headlines this run (0)
 
 _Automated research, not financial advice._
