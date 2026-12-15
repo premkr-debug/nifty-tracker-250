@@ -1,4 +1,4 @@
-# Tech Mahindra Limited (TECHM) - 14 Dec 2026, 21:00 IST
+# Tech Mahindra Limited (TECHM) - 15 Dec 2026, 08:43 IST
 **Why it is on the watchlist:** Score 6.8: 3M +23%, 6M +33%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,6 +14,8 @@ Tech Mahindra Limited provides information technology services and solutions in 
 **Management:** Mr. Mohit  Joshi - CEO, MD & Director; Mr. Rohit  Anand - Chief Financial Officer; Mr. Atul  Soneja - Chief Operating Officer; Ms. Ruchie  Khanna - Company Secretary & Compliance Officer; Ms. Pallavi  Katiyar - Chief Information Officer; Kaustubh  Vaidya C.F.A. - Head of Investor Relations
 **Valuation:** PE 30.652456 | P/B 5.667228 | ROE 0.19186 | D/E 7.249 | Analyst target 932.70514
 
-## New headlines this run (0)
+## New headlines this run (2)
+- [general] [Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GOEV1amlGdG5lR3Y1YVgydHJWMTlvWGZqSWlWMlIxLV9JbE5XNV85VXo4bHUxaHZwc2FGUVpvNjV5TGNXQjZ5aTdmSlJkNHhMZVNCZDZn?oc=5) - Yahoo Finance UK
+- [general] [Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWdmdOZjZMMXdyaFpFaVUwSzlid08zSng2ZzZZNnA3eG1LS2xpQnF6anhfbDhiaUFjZ2VMZ3dldnRGSUlONGN2SUtENk9nQ2E5TDhseA?oc=5) - Yahoo Finance Australia
 
 _Automated research, not financial advice._
