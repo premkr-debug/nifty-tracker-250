@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 16 Dec 2026, 15:47 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 16 Dec 2026, 19:51 IST
 **Why it is on the watchlist:** Score 6.7: 3M +20%, 6M +22%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Valuation:** PE 55.079437 | P/B 12.638859 | ROE 0.28331 | D/E 0.661 | Analyst target 238.33333
 
 ## New headlines this run (1)
-- [general] [Ashiana Ispat operations suspended; Rs 14.32 crore NPA loans - Multibagg AI](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWlphZmZfMExnQWM3MHlYMEtkVVFMRGJfekc3YjQxR0YzaDYxTm9VaFRCQ0dhTWE4TlREb1Z6bWFCMHdubklCck5RX2w2YVJQdjdxT0RvcTZWUTVnOEVPdllmR01ZYTZmWkdHM3E1c3lTWnVTSUNFWFdNRUdpSzA2cGhUSjJpcnhSOE5JTjg0amtMM2M3R0F6YXU2QkF4UFJzTzhEUlVFM24?oc=5) - Multibagg AI
+- [general] [Billionbrains Garage Ventures Unit to Invest Up to INR1 Billion in IFSC Subsidiary - www.marketscreener.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNU1l6OVBWNWVTRGJmcHVkS1BWRk94UHBtUjIxN3NfRmwwdUtEdzQ5NDN0LU5pOGhkN1FkV3A2TXp0TXV4VEhvdW4zbkwzQWFpM0NmMzVKUUlWRTNkcXdTeWxpenZfWmUwaXEzYXFnSFc0cGx0d1Jqa25lVTBIWGlWVTcwaVR1NElSZ2xQMGhBSU4yT2c4U05nMHU4RzJqTGJLSXVBTXZzSHNRWkRoVDlGVUYwbndUZ3VnejRsYVFQTXFTOFY4SVV0dG51Q2xFQlZW?oc=5) - www.marketscreener.com
 
 _Automated research, not financial advice._

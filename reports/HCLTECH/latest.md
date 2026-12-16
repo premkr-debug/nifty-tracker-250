@@ -1,8 +1,8 @@
-# HCL Technologies Limited (HCLTECH) - 16 Dec 2026, 15:47 IST
+# HCL Technologies Limited (HCLTECH) - 16 Dec 2026, 19:51 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
 ## Signal: **BUY**
-Score +3.5 (technical +3, fundamental +2, news -1 x1.5)  Confidence: low (no AI analysis)
+Score +5.0 (technical +3, fundamental +2, news +0 x1.5)  Confidence: low (no AI analysis)
 
 **Price:** Rs1462.0  | 1M +7.8% | 3M +17.7% | 1Y -7.7% | 3Y +10.5%
 **Yearly returns:** {'year_-1_to_-0': -7.7, 'year_-2_to_-1': -7.6}  | Max drawdown 3Y -45% | RSI 49
@@ -14,6 +14,7 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Management:** Mr. ChinnaSwamy  VijayaKumar - CEO, MD & Director; Mr. Shiv  Nadar - Founder, Chairman Emeritus & Strategic Advisor to the Board; Mr. Shiv Kumar Walia - Chief Financial Officer; Mr. Vijay Anand Guntur M.B.A., M.Sc. - CTO & Head of Ecosystems; Mr. Avishek  Chattopadhyay - Chief Information Officer; Mr. Ashutosh  Kaushik - Senior Vice President of Global Administration
 **Valuation:** PE 21.63042 | P/B 5.2834306 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [general] [HCL Technologies Limited (HCLTECH.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiWkFVX3lxTE96THNSRDNGNXYyRlhWbldxMkpoMy1OYmlxakpKRGVJN21VeGVvdnhpUy1XVWd3WGF5NUc0cTVhR0c3UzhZY01xYk9Ua2pheW5IbjlZbnpVS1Jodw?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._
