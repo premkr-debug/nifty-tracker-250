@@ -1,12 +1,12 @@
-# Multi Commodity Exchange of India Limited (MCX) - 16 Dec 2026, 19:51 IST
+# Multi Commodity Exchange of India Limited (MCX) - 17 Dec 2026, 07:44 IST
 **Why it is on the watchlist:** Score 6.9: 3M +23%, 6M +50%, fundamentals +3, news +0
 
-## Signal: **BUY**
-Score +6.0 (technical +3, fundamental +3, news +0 x1.5)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score +0.0 (technical -3, fundamental +3, news +0 x1.5)  Confidence: low (no AI analysis)
 
-**Price:** Rs3955.0  | 1M +6.7% | 3M +24.6% | 1Y +91.4% | 3Y +524.0%
-**Yearly returns:** {'year_-1_to_-0': 91.4, 'year_-2_to_-1': 61.8}  | Max drawdown 3Y -35% | RSI 56
-**Trend:** price above 200-DMA; 52W range Rs1968-4147
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': 61.8}  | Max drawdown 3Y -35% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs1968-4147
 
 ## Company
 Multi Commodity Exchange of India Limited, a commodity derivatives exchange, provides a platform to facilitate online trading of commodity derivatives in India. The company offers iCOMDEX, a real-time commodity futures price indices; and trades in bullion, base metals, energy, and agricultural commodities. It also provides clearing and settlement services; and data feed subscription and membership services. The company has strategic alliances, consultancy, and collaboration agreements with various exchanges, such as Dalian Commodity Exchange, Taiwan Futures Exchange, Zhengzhou Commodity Exchange, Jakarta Futures Exchange, European Energy Exchange AG, CME Group, and London Metal Exchange. Multi Commodity Exchange of India Limited was incorporated in 2002 and is headquartered in Mumbai, India.

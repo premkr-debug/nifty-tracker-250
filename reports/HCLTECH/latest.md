@@ -1,12 +1,12 @@
-# HCL Technologies Limited (HCLTECH) - 16 Dec 2026, 19:51 IST
+# HCL Technologies Limited (HCLTECH) - 17 Dec 2026, 07:44 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
-## Signal: **BUY**
-Score +5.0 (technical +3, fundamental +2, news +0 x1.5)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score +1.5 (technical -3, fundamental +3, news +1 x1.5)  Confidence: low (no AI analysis)
 
-**Price:** Rs1462.0  | 1M +7.8% | 3M +17.7% | 1Y -7.7% | 3Y +10.5%
-**Yearly returns:** {'year_-1_to_-0': -7.7, 'year_-2_to_-1': -7.6}  | Max drawdown 3Y -45% | RSI 49
-**Trend:** price above 200-DMA; 52W range Rs1015-1665
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -7.6}  | Max drawdown 3Y -45% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs1015-1665
 
 ## Company
 HCL Technologies Limited provides IT and business services, engineering, research and development services, software products, and IP-led offerings. It operates through IT and Business Services, Engineering and R&D Services, and HCL Software segments. The company provides application development, management, modernization, and testing services, as well as commercial applications; automation services, including digital integration, business process management, robotic process automation for intelligent automation, and low and no-code services; digital process operations; and data and AI services that consist of strategy and advisory, modernize data, simplify insights, and scale AI. It also offers commercial applications for sales, accounting, finance, HR, inventory, and manufacturing operations; cybersecurity services; systems engineering, simulation process and data management, manufacturing engineering, supplier collaboration, and digital thread and twin; HCLTech Career Shaper, a learning and assessment platform; and HCLTech Pulse, a unit focused on helping enterprise for AI transformation. In addition, the company provides cloud engineering, digital platform engineering, digital commerce and manufacturing, silicon platform solutions, 5G engineering, SemiCloud, and AITech services; and IT enablement and service desk, unified communication and collaboration, workplace assessment and automation, mobility, and cloud office services. Further, it offers intelligent operations, in
@@ -14,7 +14,12 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Management:** Mr. ChinnaSwamy  VijayaKumar - CEO, MD & Director; Mr. Shiv  Nadar - Founder, Chairman Emeritus & Strategic Advisor to the Board; Mr. Shiv Kumar Walia - Chief Financial Officer; Mr. Vijay Anand Guntur M.B.A., M.Sc. - CTO & Head of Ecosystems; Mr. Avishek  Chattopadhyay - Chief Information Officer; Mr. Ashutosh  Kaushik - Senior Vice President of Global Administration
 **Valuation:** PE 21.63042 | P/B 5.2834306 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
-## New headlines this run (1)
-- [general] [HCL Technologies Limited (HCLTECH.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiWkFVX3lxTE96THNSRDNGNXYyRlhWbldxMkpoMy1OYmlxakpKRGVJN21VeGVvdnhpUy1XVWd3WGF5NUc0cTVhR0c3UzhZY01xYk9Ua2pheW5IbjlZbnpVS1Jodw?oc=5) - Yahoo! Finance Canada
+## New headlines this run (6)
+- [general] [Tata Consultancy Services Limited (TCS.BO) stock price, news, quote and history - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsMUsxQWp5aWd0dDZLWjBxaDEwYTFEdWF1QVg2d1RVSWJkV1paQU04WjAtU2F2Um1aM1QwT01xZ0o1TTIzcFJONTYwSnRodDg3VGZEZw?oc=5) - Yahoo Finance Singapore
+- [general] [Dixon Technologies (NSE:DIXON) Clarifies No Price-Sensitive Information Shared in Philip Capital Virtual Meeting - Kalkine Media](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb095a2hRWUtyRVlTOU9YNDdMMlRJQnhJT3JvWTdjeWpLTzBPU0Q5c3dMR21KMmpSNDl3SnNnbERWM0NYZmphc2lNMndiVV93UFktR3o2cXNPNXlUc0s4Snl0QllWMkJDOE41aTRaQ2ktV1FTcWFsUTFfa1BpeWN1LXZ4djROczNxa3lQbkJob0VrallONm1MYUhiQ2FUZ1RPa3B1MXdUS1JTQUI0bWZ6WHdMZm9GdXd4S25LZ2lmd1RLb1VaQlhhMGo2YlBQSHhiZVdiaEE5ZDQxMllFTzIwQnppYVRVWVY2NzZXXw?oc=5) - Kalkine Media
+- [deals] [Pace Digitek Secures Rs 1,074 Crore Coal India BESS Contract: What It Means for the Company - Kalkine Media](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNck1ZY2hDd1phX1ZMZV8zbndNeVhSTW5xcjgzSzEydVFjTVl1Z1pkNjRQOVpRZ1liaWJmT3ZOTWl5VzY3TGUyNTk4ZjZGdUp2cmVwTVJvQnVLbHZaLU9NdnRoaTJQS3Zib3VYUFlydy11SWZPdEhfMnp3ZXpYaTNMX3ozcm9sZjVwUU5IZHlPUExUSzIxNE5PSDFlRmhTdWhTV2JHb1lJTXg3Rmt1dFIwek9XbzJQdkFvel9LckRKbURuc1oxTWp5TnNkc0pVeTIybVE?oc=5) - Kalkine Media
+- [deals] [Ajax Engineering (NSE:AJAXENGG) Acquires 100% Stake in Veerya Attachments: Strategic Expansion Explained - Kalkine Media](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcUhGUWxuNUFXMjJVeUZpbGtsWEJIYkhsdFN1RUE0WWRxZEdBZ0tabkRVRjI4TnVXdktxNjJ1UHQ5YnhnYV93Y0NLUFBMbTc4NzdNN2w5dDJWVkRsV0tkSFRFZzZHSDBoT2xNRmlGeXBtd0NuamFFM3NDZGNDMzhJWS1kREkwd2hqQUdRYzJKbVd3Vjc1WDRyY2w5ZDRNMmVpanhpMXlLVGc3M184Z2FSYzNWdTc4Z2c1c0lhVGs3cDdDbUlkLTdDb3c2SngwQncxdHdDR2h0Yk9UUjJ6SllZ?oc=5) - Kalkine Media
+- [management_regulatory] [Pilani Investment (NSE:PILANIINVS) Announces SEBI-Mandated Special Window for Physical Share Transfer and Dematerialisation - Kalkine Media](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdkRnY2VBdVo5RUJxTk1XWlBuSzhSeUZ4dHdTQS1tZGZSZmlYWW1JbFJsaVdaUUh6TFktNEl5Y0I1d2JjQUgtYVlmWXBwc09kOGdsUjdobW1qRzBDSURYaC1VaDhnTmJXYjJLWWRKVlMzeVZfdWt0RUN6bG1OMUdnRGpRR0NBYkVTUTlxU0F6YzBxQmJEaVVoTG15cGpkeUotTUhlRkdqSFlDQzBTNWt6V0pKMHE2Z0dZNDdkSDJReXJZUFRjbjkzTzV2NllRelV4TktfY0wxcDVBRnBFMThCUHZ2TS1OSlhzN0h4NTE3TGo5LTRYUXo0SU1sWQ?oc=5) - Kalkine Media
+- [results] [Tech Mahindra Limited (TECHM.BO) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiV0FVX3lxTE96YVNKRnZKdHhFc3kzbG5DU1hBLXpDSDB6aUcwSFkzR0c0UlVZanlCY1YtZmhRMEFMQXRQRjNWUDFrX2trZUVsRmpTdkRoNTBLSW5aVFRfaw?oc=5) - Yahoo Finance UK
 
 _Automated research, not financial advice._
