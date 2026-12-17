@@ -1,4 +1,4 @@
-# Tech Mahindra Limited (TECHM) - 17 Dec 2026, 15:40 IST
+# Tech Mahindra Limited (TECHM) - 17 Dec 2026, 19:50 IST
 **Why it is on the watchlist:** Score 6.8: 3M +23%, 6M +33%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,8 +14,6 @@ Tech Mahindra Limited provides information technology services and solutions in 
 **Management:** Mr. Mohit  Joshi - CEO, MD & Director; Mr. Rohit  Anand - Chief Financial Officer; Mr. Atul  Soneja - Chief Operating Officer; Ms. Ruchie  Khanna - Company Secretary & Compliance Officer; Ms. Pallavi  Katiyar - Chief Information Officer; Kaustubh  Vaidya C.F.A. - Head of Investor Relations
 **Valuation:** PE 29.94214 | P/B 5.5627217 | ROE 0.19186 | D/E 7.249 | Analyst target 932.70514
 
-## New headlines this run (2)
-- [deals] [India, EU Disagree on Investment Pact Terms Ahead of Trade Deal Signing - www.marketscreener.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0pneUo2VkQ1d2ZsSjRiVmVabXV6WTZYckZ0WWY0ZzF5Zk1hWkZsb3pQM3h3Vm9VNmJwVUwxRF9GelEzTDRFdWI0TEJtVmZhN2hjOEhVTnhSTDRYWklIckpQcE0tMWM2MHBtYTNCc1RweWdPYTJ4M291clRhbnU5aGxqOUgwSEtRaml5ZVFyWUlYdzZaU3o5NE1vTkx0cTRIQUNoSGttRERLYTJud1dNeFJnc2NoWXFZb1ItOVFVaGg?oc=5) - www.marketscreener.com
-- [results] [Tech Mahindra Limited (TECHM.BO) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiV0FVX3lxTE96YVNKRnZKdHhFc3kzbG5DU1hBLXpDSDB6aUcwSFkzR0c0UlVZanlCY1YtZmhRMEFMQXRQRjNWUDFrX2trZUVsRmpTdkRoNTBLSW5aVFRfaw?oc=5) - Yahoo Finance UK
+## New headlines this run (0)
 
 _Automated research, not financial advice._

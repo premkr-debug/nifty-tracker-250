@@ -1,4 +1,4 @@
-# Uno Minda Limited (UNOMINDA) - 17 Dec 2026, 15:40 IST
+# Uno Minda Limited (UNOMINDA) - 17 Dec 2026, 19:50 IST
 **Why it is on the watchlist:** Score 6.7: 3M +14%, 6M +31%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,6 +14,9 @@ Uno Minda Limited, together with its subsidiaries, manufactures and supplies aut
 **Management:** Mr. Ravi  Mehra ACS, FCA - MD & Whole Time Director; Mr. Sunil  Bohra C.A. - Group Chief Financial Officer; Mr. Amit Kumar Jain - Group Chief Technology Officer & CEO - 4W EV; Mr. Parna  Ghosh - Group Chief Information Officer & Data Protection Officer; Ankur  Modi - Head of Treasury, Investor Relations & Corporate Communications; Mr. Tarun Kumar Srivastava - Compliance Officer & Company Secretary
 **Valuation:** PE 62.012276 | P/B 10.976433 | ROE 0.19396 | D/E 37.171 | Analyst target 1436.8948
 
-## New headlines this run (0)
+## New headlines this run (3)
+- [general] [GRSE: Navigating a New Shipbuilding Cycle - Moneylife](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTDRqQVBJSEI4NkJJbFc1aXVZeWxmWVZLSDJLNUlHTVFHRUJsTE55SnlCWmFnZW9XSzg0VjBWU184WDA1dnMwME55ZFlEYWZVUFBzNTFlT1FUSzVLY3AtWktsSFVRU1dhUDRadGFXYVJHWDQ4QVdSbG9JemIzU21Bb2J1bzhyUFFsUkR6aQ?oc=5) - Moneylife
+- [general] [Sensex, Nifty End Lower as Drought and Inflation Worries Spread – Wednesday Closing Report - Moneylife](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbThCRWx4VFN0NkZtTmhueWhlQmtFYmpxLVpTYUl3cFZWZ0psSl9PUHZWakNrWFRZT0FKMVk3eTBnNEZmQ2hWYWtIU2wwbjhzcVRVU1FrZ0xnMTNvVFBjcEhGNndhSGtIaDJUeUVvcmNkNElSS1puc2NlNVQxenN6OWkwUVRGYUQwZGtmLVpadjlDLUgwTGV0TlVDQWZPSVd5UENSVEJiSGxoeWFFWndtVENpNm1HZnhDNkRRYk9vay1wNENDdUF1Mi1Ndw?oc=5) - Moneylife
+- [general] [Nasdaq ASPA Automobiles and Par (^NQASPA4010LMN) - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMicEFVX3lxTFB3eHFwQ0t0ZF9JaTJrTkNXcHJxeTF2MXhLNnV0dUJlbG5uZFdHNGVOcnF3MTFiN3V1eWItTG55bHd1dzV2c1lheVpUc0JGZUwzVTY4b0Y3UFpKalFIeHVOZFpLd2NDbjEtZ1N2SXJ4YWU?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._

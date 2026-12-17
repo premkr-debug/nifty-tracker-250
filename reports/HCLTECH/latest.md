@@ -1,8 +1,8 @@
-# HCL Technologies Limited (HCLTECH) - 17 Dec 2026, 15:40 IST
+# HCL Technologies Limited (HCLTECH) - 17 Dec 2026, 19:50 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
 ## Signal: **BUY**
-Score +6.5 (technical +3, fundamental +2, news +1 x1.5)  Confidence: low (no AI analysis)
+Score +5.0 (technical +3, fundamental +2, news +0 x1.5)  Confidence: low (no AI analysis)
 
 **Price:** Rs1433.5  | 1M +6.6% | 3M +15.4% | 1Y -10.0% | 3Y +8.3%
 **Yearly returns:** {'year_-1_to_-0': -10.0, 'year_-2_to_-1': -10.6}  | Max drawdown 3Y -45% | RSI 51
@@ -14,7 +14,9 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Management:** Mr. ChinnaSwamy  VijayaKumar - CEO, MD & Director; Mr. Shiv  Nadar - Founder, Chairman Emeritus & Strategic Advisor to the Board; Mr. Shiv Kumar Walia - Chief Financial Officer; Mr. Vijay Anand Guntur M.B.A., M.Sc. - CTO & Head of Ecosystems; Mr. Avishek  Chattopadhyay - Chief Information Officer; Mr. Ashutosh  Kaushik - Senior Vice President of Global Administration
 **Valuation:** PE 21.20876 | P/B 5.180436 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
-## New headlines this run (1)
-- [management_regulatory] [Carysil Limited (NSE:CARYSIL) Receives Unsolicited ESG Score of 72.5 from SEBI-Registered SES ESG Research - Kalkine Media](https://news.google.com/rss/articles/CBMi4wFBVV95cUxONWtGZzAxbDVGZGVxLWRMZ2N4bnk0TVpLVl9jVWtwLXBMeE5UakZtZS1kdG1xWW5fUExnRTRpcTAtSUtxT1BNTy1VcjdrVllHVk1DRjh1SjZGWkR1c2lxWDBOeTNVUkd6Ukt4YlNpZTZuMHdkRkhhdklqaFdITzZmSjBwMFpuX0NpNkVieW9mNXJJc201Y3luZ0RDXzZvOUhvM0RPd0RzQWZzZUdVb0VRbXNpV2d4aVJNN1hnWlFkNmRiUWxzQlBUZVJHNHhMUTZjT1pEQ0tpZkFULVQ3TnBZa1RNMA?oc=5) - Kalkine Media
+## New headlines this run (3)
+- [general] [Systematic Technologies (NSE:SYSTMTXC) Files Newspaper Publication Regarding Third-Party Bank Auctions - Kalkine Media](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVEQzMWFhYkhpV3M3X2ZPY1B0a0RPQXpGdjJ3bE5kRUJWbUlMVmpTODNTTk8zVFlTUkNIMUdyeTBpN2trUUJnR1JJeVVjb2d0cmdwemxkWWV4YXluRklXMjRaUklOcVZVbXE5UHM5dDhMak5LWHYtcVRvYVA0dkRpVVhQeGhmaXpEMnB6aHFhNUhIWFlzVl8yRmpydGFJdktobE1vTWtmVnlrV2gwWU5NRVBOamtxeHAyZFRwNzdqRGFVWEpqa0dKTTc2RnB6ZGlPSDNKSG9PamhGcXVUaXpv?oc=5) - Kalkine Media
+- [management_regulatory] [Subex Limited's SEBI Fine Waiver Request Denied by BSE: Details and Investor Impact - Kalkine Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxPd0d1TjBiY3lkUk9EcHZ2MGVrbTdpMTFHSnFmTl82QlFZeFRkUEw5WmxNUjZNSXNLUDNkc2xnRnZIUVdrTFJHZnh6cjVXbm5KV0VEMThGOGE3RWgxbDc1dElBdnB1VHhmaXpaQTdqMURvNVlIUzJwbDFLZXdNb0pUWUFYVkZXRjR5dUJrbnlVRFk4ckZGUkZReTNlQ2JXV3F5YTRTVjhIdXVtVGdCdTV3SHBwQUNtSDlfSTRER2htTlN1X1FDRmR3?oc=5) - Kalkine Media
+- [management_regulatory] [Aether Industries Limited (NSE:AETHER) Reports Unsolicited ESG Rating of 64.9 Without Company Engagement - Kalkine Media](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdmNuNGJUcjgwcEtZUGVBOFJ6WE00RE9ieGVybXFFZ3V0SW5heFVFai1QdFdBcmY2ZVlzc2lSeVJJT3c4NEJXN3pNSmZyTzBFaG4yS1dMZkw3MWtpSzhrSEdZblFOZ0RTX2dTNDhOY2hubHJkdjdnTHZ5VnRHaXFVV2R3ZmtPS0sxXzdJbGhKQlpOWjhPLWFJNWlDVGxzcUwxVWUzQklQRG5fTkhCQzdpcFBSc0dGM1BxNkhPZlh6SXlmRGEtell0QktVS2xZNklLLTBOZi00eTRIandjU3ZhWg?oc=5) - Kalkine Media
 
 _Automated research, not financial advice._
