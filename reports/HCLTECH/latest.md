@@ -1,24 +1,21 @@
-# HCL Technologies Limited (HCLTECH) - 18 Dec 2026, 13:53 IST
+# HCL Technologies Limited (HCLTECH) - 18 Dec 2026, 15:39 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
 ## Signal: **BUY**
-Score +6.5 (technical +3, fundamental +2, news +1 x1.5)  Confidence: low (no AI analysis)
+Score +8.0 (technical +3, fundamental +2, news +2 x1.5)  Confidence: low (no AI analysis)
 
-**Price:** Rs1438.0  | 1M +6.9% | 3M +15.8% | 1Y -9.7% | 3Y +8.7%
-**Yearly returns:** {'year_-1_to_-0': -9.7, 'year_-2_to_-1': -10.6}  | Max drawdown 3Y -45% | RSI 51
+**Price:** Rs1446.1  | 1M +8.5% | 3M +15.9% | 1Y -9.5% | 3Y +9.3%
+**Yearly returns:** {'year_-1_to_-0': -9.5, 'year_-2_to_-1': -10.1}  | Max drawdown 3Y -45% | RSI 51
 **Trend:** price above 200-DMA; 52W range Rs1015-1665
 
 ## Company
 HCL Technologies Limited provides IT and business services, engineering, research and development services, software products, and IP-led offerings. It operates through IT and Business Services, Engineering and R&D Services, and HCL Software segments. The company provides application development, management, modernization, and testing services, as well as commercial applications; automation services, including digital integration, business process management, robotic process automation for intelligent automation, and low and no-code services; digital process operations; and data and AI services that consist of strategy and advisory, modernize data, simplify insights, and scale AI. It also offers commercial applications for sales, accounting, finance, HR, inventory, and manufacturing operations; cybersecurity services; systems engineering, simulation process and data management, manufacturing engineering, supplier collaboration, and digital thread and twin; HCLTech Career Shaper, a learning and assessment platform; and HCLTech Pulse, a unit focused on helping enterprise for AI transformation. In addition, the company provides cloud engineering, digital platform engineering, digital commerce and manufacturing, silicon platform solutions, 5G engineering, SemiCloud, and AITech services; and IT enablement and service desk, unified communication and collaboration, workplace assessment and automation, mobility, and cloud office services. Further, it offers intelligent operations, in
 
 **Management:** Mr. ChinnaSwamy  VijayaKumar - CEO, MD & Director; Mr. Shiv  Nadar - Founder, Chairman Emeritus & Strategic Advisor to the Board; Mr. Shiv Kumar Walia - Chief Financial Officer; Mr. Vijay Anand Guntur M.B.A., M.Sc. - CTO & Head of Ecosystems; Mr. Avishek  Chattopadhyay - Chief Information Officer; Mr. Ashutosh  Kaushik - Senior Vice President of Global Administration
-**Valuation:** PE 21.275337 | P/B 5.1966987 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
+**Valuation:** PE 21.395178 | P/B 5.2259707 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
-## New headlines this run (5)
-- [general] [Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yalQ5UEVUam1yTTFraUdrZXFSOHpCVjFISnU2azRaSTBIOGI2WlhXUFdCdmpBSUQ5aTJBWlBaVjdacEp5ZkVHX0VSNzZnWGRTVUNnejFB?oc=5) - Yahoo Finance Australia
-- [general] [India stocks, rupee, bonds, swaps, call at 10: 00 a.m. IST - www.marketscreener.com](https://news.google.com/rss/articles/CBMilAJBVV95cUxNblBKaktIV0VHcFI3cVFfOWNuUUFON2pyQ3lab0V5MUp4QWFUQ2RobDE0MmNKVXZoMVFvSTJidnR2c3dCTDJGbjR4S3RTcDY1VTlrNnp6QjB4bktDdVZVUDBud3hBOVloQ2xScUxlOS13a2MwX2hYRjlXUkVWVm5lbGFnQ3g5UWIzcTU0RDBTdkY0ZHV5X2R4bTJid2lTMW44dGNRY2VqUHRGQ2Z6cEs3VWNDMkxtYmR5U3pLX28wMGtMMFdLRDF3YXBlcFJUTFAwcVNLRXFEMVRqNHBqei1RVURTMGJ6VXpEXzRUNF9RbjlJNWh6Ums2Q2pGUzRubkczNl9TYWhWNXVCUW9Mb29yN0xYRUM?oc=5) - www.marketscreener.com
-- [general] [Closing Bell: Sensex Recovers Over 600 Points from Day's Low, Nifty 50 Ends Flat at 25,660; IT Stocks Fall 2.10% - Dalal Street Investment Journal](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYVZDdnlaTFVvZ3RLMklnNkMzTUNWNWxfbzJ1OFk3STJrb0RhUGNrTVpaVk9aVTh2ZnVtTl9ONGFTVHlZY2lhdHc0MG9SVUdoRnEwNmhZa3paVkZ0UjVoYUpZeHhPc2xtV1FjU2ZhMFV0RlM1VzV2WDBsTUFUUGU1YkczVGp5X1RpTmVTVGFPYW5vVmpuN0RoSTUwMFhVRmpjam55WWVZOW1CTzRSTkU1bTBoX2dmbkJaN0VsdmtOOGU2bGJoQWt2RG1lNWlqVnRrd1B2TnoxS0JSV1hadk1KSlR4NGFwdWFGc1E?oc=5) - Dalal Street Investment Journal
-- [deals] [TVS Motor Finalizes 44.64% Stake Acquisition in Times Cricket LLP, Joining Consortium for Royal Challengers Sports Buyout - Kalkine Media](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMExYMHhfdW44MkdYa1d0cmVoaHhQN2hIQnFFSWVqNkdld09NQ0Nzb0gyUEJvSFRQcnlJX3VFclBZLTZLd1pwSDJpZW9YbjIxQ2Ntazlwd09kRERFSW1pLW5tdDZkSEt3WVdKd2E4Qkg4aklLc0JxUzV6dy1zRGdMeWNnQzlKQ0xyRjNRVE93NF9jTmZfY3ctUlhNOV80VmEtNHZyNmJyZEZxN3RzMEw5aTZCMS1ab3FCSWxnd1hUZVFlTy1tYlVKZlBKME03QXRjX1REWUZLbjctUHQ1cWtpTlQ1cTJubGpaSmZfdi1SLTZjdWlZN3NVVA?oc=5) - Kalkine Media
-- [management_regulatory] [ICRA Reaffirms Sterling Tools' AA- (Stable) Credit Rating on Rs 291.19 Crore Debt Facilities - Kalkine Media](https://news.google.com/rss/articles/CBMizwFBVV95cUxNTWdwRzlPSDJQNkE2ZFZvVjhYLWJvMVVsRlI1d0FmQ2gwWnBMQXBCTnlfY21BWjN5anBRSk5YWWZKeEt2a3VwLTZCMHdweS0yOUxPMWxWRnBFQkRlcUh4YzFsOVFudFVXU0ZLeUFQS25YSk9uWWhXY1RKSTdlMy1QcDQxWWRJUC1Pb2pha3RQdlRCb2QxQXJfdHJfTUI3aU5oeGRzblNWUmpuZTFwakNUV2xCbjI1Z2tUYXF2T3BrQVZPX1BLTjB3c0tzRlJXQ0k?oc=5) - Kalkine Media
+## New headlines this run (2)
+- [general] [Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yZG1MMUJWTjQzeUxZdV9QMF90azdyZlhNOTctMFZTMTYyRVhVWlZKbDFRenlSZXN2aEpLWTRkVHlROVpBNmpZYWZ5V3EwZ2FQU2loLQ?oc=5) - Yahoo Finance Singapore
+- [general] [Tribhovandas Bhimji Zaveri (NSE:TBZ) Announces Transfer of Shares to IEPF Due to Unclaimed Dividends - Kalkine Media](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY3U1MjlQUXBUcGwySFhxNmtCRE9TNV9mVllHTE92Q0VpeWE0ZDF4M1pDdXNzVVZyN05jcGJ0RUw4T1htZVZlaU5YeUxEQVR1WW9xTFE5N1pIUm9jMjZxMG83bHA5a0VPS3cxMHkwTVZrMlVUQ0NHS0NUelJYa2NpN044dkRwVXBKSkR6OTBqZ0ExWGE4NlJRb0Q0cWIyOWVZMEl2WElfS2lXRFJwUTdvOGoyZkJwV1dlSUFLdVdNS1cySnlmVzJ1Yng1NTZJVlNncGF0endpZDFCUEZS?oc=5) - Kalkine Media
 
 _Automated research, not financial advice._
