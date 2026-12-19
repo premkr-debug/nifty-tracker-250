@@ -1,21 +1,32 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 11 Dec 2026, 20:39 IST
-**Why it is on the watchlist:** Score 6.9: 3M +24%, 6M +38%, fundamentals +3, news +0
+# The Indian Hotels Company Limited (INDHOTEL) - 19 Dec 2026, 07:44 IST
+**Why it is on the watchlist:** Score 6.9: 3M +25%, 6M +28%, fundamentals +3, news +0
 
-## Signal: **BUY**
-Score +3.0 (technical +3, fundamental +3, news -2 x1.5)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score -1.5 (technical -3, fundamental +3, news -1 x1.5)  Confidence: low (no AI analysis)
 
-**Price:** Rs920.25  | 1M +4.3% | 3M +27.3% | 1Y +26.7% | 3Y +112.2%
-**Yearly returns:** {'year_-1_to_-0': 26.7, 'year_-2_to_-1': -7.1}  | Max drawdown 3Y -36% | RSI 53
-**Trend:** price above 200-DMA; 52W range Rs568-921
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -12.8}  | Max drawdown 3Y -36% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs568-921
 
 ## Company
 The Indian Hotels Company Limited, together with its subsidiaries, owns, operates, and manages hotels, palaces and resorts in India and internationally. It operates through two segments: Hotel Services and Air and Institutional Catering. The company operates hotels under the Taj, Claridges Collection, SeleQtions, Atmanan, Brij, Tajsats, GATEWAY, Vivanta, Ginger, Tree of Life, amã Stays & Trails, Qmin, and Taj Sats brand names. It also provides trails, stays, restaurants, bars, clubs, spas, salons, food and beverages, and boutique services. The Indian Hotels Company Limited was founded in 1868 and is headquartered in Mumbai, India.
 
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
-**Valuation:** PE 59.25628 | P/B 9.603243 | ROE 0.16541 | D/E 22.018 | Analyst target 890.5862
+**Valuation:** PE 58.254993 | P/B 9.440971 | ROE 0.16541 | D/E 22.018 | Analyst target 895.7586
 
-## New headlines this run (2)
-- [general] [IHCL Honoured For Customer Centricity And Service Excellence At The State Of Cx India 2026 - The Indian Hotels Company Limited (IHCL)](https://news.google.com/rss/articles/CBMixgFBVV95cUxNWDRubVN1c1phdGNwYkVmVlZXbEx3ZmNNUW40RHlEMW5STnB3Y1VTSE5pNW02YkRyUmV6YVoxLVNyUkZQMG1helhlYjhCQm10TWpwMFdudzA5Skl5VEhESHVyRHo2NVczT1F6ZDQ3S1V5VzV0cm1ad2ltRnhKb3p4N0NPMlFJZ2k1SGt4Ml9KdzV3RWpsTC1uZjFMN1FKNGg2TV93NTJJcVpVTWRfa1VlWTJTQ3piT1RWN1Z1WjdCbXFnN0Q3WHc?oc=5) - The Indian Hotels Company Limited (IHCL)
-- [general] [IHCL Opens Himalayan Woodcroft – IHCL SeleQtions in Himachal Pradesh - https://safariindia.com/](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6RVNCRHJQRTd6SWItMXBPdTlCa3ZWdi1xSzhienZhTEZQTkVrR1lVMEZtemlDVFM4ZUJENW41U25HdFNXR2RDSG11cElINVFSSGprM3kyMEV1WTVsN01pUzM1dENfUQ?oc=5) - https://safariindia.com/
+## New headlines this run (13)
+- [general] [Indian Hotels Company Limited Faces ₹217.44 Crore Tax Demand - Multibagg AI](https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDAtV1dacUkzZDBwbnk2RHl4UXRuZkhwSkpaSFhIOG9LUmVnQkQzZUNGQkVnLWpKUWpqYjVRQ3RUYlFNa2pPUHc1cF9kZmo1N0RMeVdWeGtnQ1JJdkV1WE90WUVfNG41cGR4V28xT2ZFcmNLV0s4azhBQkVIOGRRWk1FMkhoV0E?oc=5) - Multibagg AI
+- [general] [IHCL Strengthens Commitment to Skill Development with a Hospitality Training Centre in Gadchiroli, Maharashtra - Hospitality Net](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMGhtUS0yRWZjNFlTYmxTSVBJVGNpVURyb2hPTEhhMlk1bkE5b3UyTlVSRmljeWxSZkFERVpjM01qQkdiYU1BWUVZbjdMZ0lNUi1jdVlUa0FFQzM4RDNnWFhrRHYxQ2tucF94SUVIWWJVTUw2NnZJb3gwOEJHcm1GYnFCcWYyX1NmdzJXZXpoV3VRQ2g5UTQwekd6WmNLaFI5NzE2ZWw4M1Y2WXgyemhOeE9oemFaNXR2Q0F0ZFd1VnpsUEdpdU9FLUt3ZXNWMzVZb3U1VUxuelQ4ZGV3elJ0NF84MVBRSnds?oc=5) - Hospitality Net
+- [general] [IHCL Expands Its Gateway Portfolio With New Hotel In Dhanbad - Outlook Traveller](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkh1ZTFlRjlQcGp3Y0ZLNEs1cThBZE5TaENjSGhqYUFCMFNScHhoZWtja2hJTU9NckI4LUNMenhkc0NIRHJLNFVaaUdBYUNRWU9BT3duUUFvTXJPMnBPblFyUkRHMGtwMVBCajFILW9nZlZtdGpMLVota3ctQVdKMlY5Z1ZQRVJFcjZxTEdfX3pIbks4LWhyZ2ZBVnRxZ2s?oc=5) - Outlook Traveller
+- [general] [IHCL opens 50-key Ginger hotel in Igatpuri, expanding its Maharashtra presence - Hotelier India](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSmhoMEdwOG9ibWVlSUxaNjFOdHZGRW42R25GRUZLaTJHSlBhb01TdVFFZnlsTHUtcUVrZlIxMm1sTHJCNGg5ZnlkaXBIVW84M0ROSDZwSmpTbHBvV3lRTWlLdE9ISFZDM01lcWtIdW43X0l1Sm04QUt2QXUtajB2TU51TUVDUlU2TU12YVE4ZmJ6eEU0SThHeXB1NDdXUEdaZ1FSLThnM1JwMjFpMDFxeEg4dmlGRW5IYmw4?oc=5) - Hotelier India
+- [general] [IHCL signs Gateway Hotel in Dhanbad, Jharkhand - www.biltraxmedia.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQUhUcUt2Z1dDbmw0ZTFOVU56Y056QndtX21ERG9Wd3NycXNMLUxDeWtIR2tTMEx4N2k1T3J4b2V4VWNuOVlidUx1R0U1YmxPQjg3YzdacjZDeVI5NERtNHRpLXJGcGx3cTdLczdfR0wzdksxbFhuYTh0UV9HTGowUA?oc=5) - www.biltraxmedia.com
+- [general] [Lemon Tree Hotels Expands Maharashtra Footprint With The Signing Of Lemon Tree Hotel, Chandrapur - Indian Retailer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZG1hX1hOQmtMTHRxZnc4X252VGlBbXV4TDhzaTJVdF9IZ3JqdkZsc2F0R3VnclZ1aGM1Y0o1OTB1SkNTN3FEZEMxMURkeVQ1ajJUUDNjSnl1Q0cwc3NzSlBWaExBTHB4V0ZMakFEM1MxUWxOblpaelBPQmpzS0FYVXZzQUx1YTEtSE52UGhmV0x4NnJGb1U4Z3hUWWhVV0JwaTFpTk5IaG9KTDFXdGlCdHhiRE51VnA4WmtWX0NBSFNvWDlvbTZNRVFSUy1qSU5OamJySFZ1QQ?oc=5) - Indian Retailer
+- [general] [Top 10 Best Luxury Hotel Chains In India In 2027 - Inventiva](https://news.google.com/rss/articles/CBMijAFBVV95cUxOVFQ5NDhZVGxRdFFYTlBFSGRNSDZ2LW9JdWUxSHRhVTAyS2JmN3NsNDJvY3RpbWNxU3IxRC1vN01OMlRvVDRQYlFnMlFCcGs0ZkNFSWhWbmJRN19lSy1MNlJFMXhCa2o2dEVudnhLdjJ0MkJpa25za2VIYnVnZ2RWdVo3UHlYa0JCMnNhWQ?oc=5) - Inventiva
+- [deals] [TajGVK renamed to Krishna GVK Luxury Hotels after ownership shift - scanx.trade](https://news.google.com/rss/articles/CBMivgFBVV95cUxNV2MtdnMxNHhBbVdUZFROUDlwYXdvekJFMnpXemphSTg4UFNOTHZLQmtOOC1hUEFzWXh2cXVjdEhWRkVQR0I1OHNwTWhTdDBPNE5QWEsyVzhiQUFuQ0docWlZbVhtNEwzWjF2eWRNLTdiV3FsUVhOcGNGXy1MdlI3ekRnRnBva3RKTHhZdHBxZ01mek9jbmJ5cnBpazd3elV2QlN5RTRFZFVZTXhubWlJZnM5S3daTl9hSzBMMFdR?oc=5) - scanx.trade
+- [deals] [TajGVK Hotels & Resorts Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZC0zOXJsMXZnYS1TMy11Tld5U19xSzF1a3FQNlliNWxqSHdWYVVReUJWYS13N3UyYUtUVHk5QkJUcWJaUDdCdEZuZlFKc3BtZ1RwQWdHSFowSkpTc0hqNWJNR1ZISjJTNE1YNDBvaExiaDY5ODFocl94Q1VwWXVyU2xZRF9CZ0kyNEFR?oc=5) - NDTV Profit
+- [deals] [IHCL, Tata STRIVE and Lloyds LMGSE launch hospitality training centre in Gadchiroli to skill tribal youth - Hotelier India](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQjZwQ2RhU0VvOExFc29qUkNXQzg5RVV2R256aTZ1eU1Wbm5NUnhRekhTcnlmTW1kQUUwWGFXUlZZb0RsMDZMZTNiQUpQU2dSYVE4MlpfMTI4ZGh3ZFgtczZNeElLMGp3T0tWYVBjNHY2eHVJbU54ZGdEa3c3TUxyeC04MzZmdld3U0V6MHNzSDlQTmFSakNLay1WXzBLYzVJdlc0aHRwcGhWMGdpWkRHVjJjRTB0ZkhQQUI2cU9NTE05UW5PbUVHV2ZwWDR4NDh2X3JSemVtdS05QnNEb1E?oc=5) - Hotelier India
+- [deals] [Hotel Polo Towers IPO RHP Analysis: Rs 250 Crore Fresh Issue - Multibagg AI](https://news.google.com/rss/articles/CBMirwFBVV95cUxNWWZ4VkdsZ0ItZVMyUjlBcFFKMmFLRVlYcWJGZkdhRXV4Ql9HR1pOcFNBNzJnbmNPMGpHdVNXTmt1a3AtM3BVUXR5RWExQm1PcTY2Z242Q0xNX1BBd3FSdEhVU1hBR0VQYVJYVk5BRFJ4bnQzWkxMYUN3bWN5YUhHMUFtaV9YajltRlhUcXVzLWpkaXZkR2c5ajhGVFNMVE5vbDZBX0Z0OHJuNVV5Tzk0?oc=5) - Multibagg AI
+- [products] [Training centre launched in Gadchiroli to skill local youth - ET TravelWorld](https://news.google.com/rss/articles/CBMiywFBVV95cUxQU1lxX0o2TVZZYndDTHgtSkM1TUt1d0VqUnZVUTltaHhSdnhxc2gtbGN3X0s1ZHZ1TVVrdjdnLWU5a1pONUxjc3p4bWs2TkRhSWY1N0dfU2NYOGV2Qk01MWtUSy1hR1ExcGxhSmt1c0xWTnhuNVRGNWttdk04X2NvY0lKcktTWXFsLWMtaERTMUV4RjJNQ3pWMUE0RXVGRGlqSmJueFp1WFVEc1JXRlB4d2M5LWRHTHZucVFsVll2cm1IYjB0RzZYM2gyVdIB0AFBVV95cUxNTWRTcE5EUExrZ1hINDBVaVJFdDdZRzRndGVvc3B0OEJSa3U3Z0JVWEJoMmxwbXNMamJsbzllUGV1ckppUXhmaWJ6ZVpPajJzcHdraFloNjhRNW1hLThwZi1aOEItOGxYRU5tSVVhQ3BUQWdMNFhvRHJwbktIQ25DY2ltSXJHbGVBaWktejBBWW83anZIZ3NMRnhvanFuUzJhem0wWU85YUF3TThVbl9DTkRuM0N5TTFnNmY3dXlpTUxuOWRzY0ZwbEZlcGRoTUVS?oc=5) - ET TravelWorld
+- [products] [IHCL launches news resort in Udaipur - Biginfo](https://news.google.com/rss/articles/CBMihAFBVV95cUxNdzY2dzh1S21HVDBCNWRScWVuazlzWEhINXFKUWVqNk14TTNPWVUzMHR6T01XcFI3M2VEeUNxaEtFcEY0WUdpanlwZWVEck92TnE5UHp4T2VzeUJ2U0pwNTc0Q0c2eHVqRFg0V0gxVTk1RnJNZzh1bGlRUVBMVXlOWEhUdUM?oc=5) - Biginfo
 
 _Automated research, not financial advice._
