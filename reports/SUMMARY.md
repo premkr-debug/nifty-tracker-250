@@ -1,4 +1,4 @@
-# Summary - 19 Dec 2026, 09:36 IST
+# Summary - 19 Dec 2026, 13:39 IST
 
 Ranked best -> weakest:
 
@@ -7,5 +7,5 @@ Ranked best -> weakest:
 | UNOMINDA   | 1377    | BUY      | BUY      |     7.5 |     0 |
 | KALYANKJIL |  725.8  | BUY      | BUY      |     7   |     0 |
 | GROWW      |  246.12 | BUY      | BUY      |     5   |     0 |
-| INDHOTEL   |  904.7  | BUY      | BUY      |     4.5 |     1 |
-| NYKAA      |  385    | BUY      | BUY      |     3.5 |     0 |
+| INDHOTEL   |  904.7  | BUY      | BUY      |     4.5 |     0 |
+| NYKAA      |  385    | BUY      | BUY      |     3.5 |     1 |
