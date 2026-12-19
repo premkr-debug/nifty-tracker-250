@@ -1,4 +1,4 @@
-# FSN E-Commerce Ventures Limited (NYKAA) - 19 Dec 2026, 13:39 IST
+# FSN E-Commerce Ventures Limited (NYKAA) - 19 Dec 2026, 15:27 IST
 **Why it is on the watchlist:** Score 6.8: 3M +16%, 6M +35%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,7 +14,6 @@ FSN E-Commerce Ventures Limited, through its subsidiaries, manufactures, sells, 
 **Management:** Ms. Falguni Sanjay Nayar - Founder, Executive Chairperson, MD & CEO; Mr. Padmanabhan  Ganesh - Chief Financial Officer; Mr. Chetan Rajendra Sharma - VP, Group Company Secretary & Compliance Officer; Ms. Adwaita  Nayar - Executive Director; Mr. Anchit  Nayar - Executive Director; Mr. Rajesh  Uppalapati - Chief Technology Officer
 **Valuation:** PE 343.75 | P/B 67.003136 | ROE 0.20768 | D/E 89.469 | Analyst target 364.2143
 
-## New headlines this run (1)
-- [general] [Godrej Pet Care Takes Ninja Pet Food to North and West India - Indian Retailer](https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEJzT05SSzFWalJkU3pUQmpwZHZka2dtd0ctbmFuY0lfcEpfU0k1aEc4c2hBSmwzWkNMNHRNN0FMZjZVbThKbW9DWUZPenhtZmVRbXJFX3BnSk5SeEVEd2U5bzdxY21tdWZCNU9acnJOMmtVMHp6QVg4Q3JsNFdQUm9RUWd1MkdTbXEtblBVYy1TRjhOQmxUMQ?oc=5) - Indian Retailer
+## New headlines this run (0)
 
 _Automated research, not financial advice._
