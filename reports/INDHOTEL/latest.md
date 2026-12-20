@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 20 Dec 2026, 15:27 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 20 Dec 2026, 19:54 IST
 **Why it is on the watchlist:** Score 6.9: 3M +25%, 6M +28%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,7 +14,6 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
 **Valuation:** PE 58.254993 | P/B 9.440971 | ROE 0.16541 | D/E 22.018 | Analyst target 895.7586
 
-## New headlines this run (1)
-- [general] [Inside Palitana: How the world’s only vegetarian city embraces non-violence - The Week](https://news.google.com/rss/articles/CBMi0AFBVV95cUxObXBDZGs3Wl9oTDRoazZnVXRLeklXeENFbmlLcUNmeEd6eS11Y05aa3RuYTVjekhDMlZpUHlqcndpcU12Y05keGNxdVFONHFjQlNuWTRJZkJJdjIwclU0V3VHVERqUVRGRllLU3Y3aVhpV3ZkTjJ4TlpmRHE2cGlkRnJIZ3FYZnFEOUZqNWVwTThUcGppTkJob2tnS1FCbmFwVGlRMjBZaEd4Q0U5b0IzUnY1YUhobnVveGIwUmwyYmdvdjVBanEwZG5hZ01yMkhf0gHWAUFVX3lxTFBKRVJiRU11NTl3UHByajRhNkxzM195bTUzZjB4OUR4WndlTzBFdGVhMF92YUhMNU9xa2RSaGQwLWRUV2hKQS16Q05BU3BURTRSQXFuUnE4eWdsY0RRcEtKM2JLWk5TM1BnU0g3a29PaHdOMEZETkR4UUMwZnFTM0FleERhdnZZOEFGazh3M0xyb3U4eDF3eXEyWXNmemNuOGNqRG1KaUdCaXJGZUx1OVIwaml4R1hzdHdCR1cyLW5PWEFGaWg2X1QzZEc3WW10LWVoSXM3bmc?oc=5) - The Week
+## New headlines this run (0)
 
 _Automated research, not financial advice._

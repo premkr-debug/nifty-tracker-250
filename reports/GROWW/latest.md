@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 20 Dec 2026, 15:27 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 20 Dec 2026, 19:54 IST
 **Why it is on the watchlist:** Score 6.8: 3M +24%, 6M +19%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,7 +14,6 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Management:** Mr. Lalit  Keshre - CEO & Whole Time Director; Mr. Ishan  Bansal - CFO & Whole-Time Director; Mr. Harsh  Jain - COO & Whole-Time Director; Mr. Neeraj  Singh - CTO & Whole-Time Director; Kunalraj Singh Chhabra - Head of Investor Relations; Mr. Ashutosh Ashok Naik - Chief Compliance Officer
 **Valuation:** PE 55.15695 | P/B 13.188934 | ROE 0.28331 | D/E 0.661 | Analyst target 238.33333
 
-## New headlines this run (1)
-- [general] [Turtlemint Fintech Solutions Limited (TURTLEMINT.NS) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UU1kwSC1QQVdoR1RLdm1TejdWamh5a2s3SjMxOFRXWVZ3clBLR1dKbEZqVmhIMG9FUTB2MTA5TmtOUFkzdmRSVUE2TzhUcFB3R3FPejNxUVZHa21fd3c?oc=5) - Yahoo Finance Australia
+## New headlines this run (0)
 
 _Automated research, not financial advice._
