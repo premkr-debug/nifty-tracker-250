@@ -1,4 +1,4 @@
-# Uno Minda Limited (UNOMINDA) - 19 Dec 2026, 19:31 IST
+# Uno Minda Limited (UNOMINDA) - 20 Dec 2026, 07:37 IST
 **Why it is on the watchlist:** Score 6.8: 3M +19%, 6M +30%, fundamentals +3, news +0
 
 ## Signal: **BUY**
