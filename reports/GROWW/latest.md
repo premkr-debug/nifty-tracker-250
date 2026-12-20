@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 20 Dec 2026, 07:37 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 20 Dec 2026, 09:37 IST
 **Why it is on the watchlist:** Score 6.8: 3M +24%, 6M +19%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,7 +14,6 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Management:** Mr. Lalit  Keshre - CEO & Whole Time Director; Mr. Ishan  Bansal - CFO & Whole-Time Director; Mr. Harsh  Jain - COO & Whole-Time Director; Mr. Neeraj  Singh - CTO & Whole-Time Director; Kunalraj Singh Chhabra - Head of Investor Relations; Mr. Ashutosh Ashok Naik - Chief Compliance Officer
 **Valuation:** PE 55.15695 | P/B 13.188934 | ROE 0.28331 | D/E 0.661 | Analyst target 238.33333
 
-## New headlines this run (1)
-- [general] [Top 10 Best Wealthtech Companies In India In 2027 - Inventiva](https://news.google.com/rss/articles/CBMijgFBVV95cUxPa1pzQTU3NVVVYXJlMC01a0pJSmFtUGVhQUs1SHBQTjVTVjltR01icGxFYWxRUDZISXItTVA1cFlROWp0M2ZxSG1JdEhiZUJGUHN2T1FZQmFaWXBLTXFQVmxPbDF4RUJCTG52UWM0OEoybzBDZkE0OTNpdnZvUzZVNWFBNlliZ1ZabkpFQkxR?oc=5) - Inventiva
+## New headlines this run (0)
 
 _Automated research, not financial advice._

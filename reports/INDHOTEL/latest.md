@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 20 Dec 2026, 07:37 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 20 Dec 2026, 09:37 IST
 **Why it is on the watchlist:** Score 6.9: 3M +25%, 6M +28%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Valuation:** PE 58.254993 | P/B 9.440971 | ROE 0.16541 | D/E 22.018 | Analyst target 895.7586
 
 ## New headlines this run (1)
-- [general] [IHCL Announces the Opening of Ginger Igatpuri, Shirdi - Indian Retailer](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQnEwaW5qMk1lQTVENXY5R25sa3hhUG42R2dXYlZINUhaUEEyT1VoUEh5WjFLblVPazRieXNRQmpxMXNYTkJyenYtc2lPdE4xN2RPR0Y5UEZnOE11STJXcmlCZ1ZCejQ2MXdoRl9oX2NPSWtadFZrTjhmUGFCMklsV0hzY2xCQ1E2U0trRDBLUkVYTXJITlRIdDhvQTZFYVl0UTBIRA?oc=5) - Indian Retailer
+- [general] [IHCL Signs New Ginger Hotel in Visakhapatnam - https://safariindia.com/](https://news.google.com/rss/articles/CBMieEFVX3lxTFBVbUt3QlZpR1VpcVBnaFBkYWE2U0FqVnhlSE9Na0RxNmJIU0dnbjJPRGJLZlA0ZHlsT1BTSW41ZU5kRTZoWURXQlFqYnMtM29jZHNYLWs0ZXhNOVFILXdYYU1GeW9WRUF2bDViNnRwcVFvUVAzUFRpbA?oc=5) - https://safariindia.com/
 
 _Automated research, not financial advice._

@@ -1,4 +1,4 @@
-# FSN E-Commerce Ventures Limited (NYKAA) - 20 Dec 2026, 07:37 IST
+# FSN E-Commerce Ventures Limited (NYKAA) - 20 Dec 2026, 09:37 IST
 **Why it is on the watchlist:** Score 6.8: 3M +16%, 6M +35%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,9 +14,7 @@ FSN E-Commerce Ventures Limited, through its subsidiaries, manufactures, sells, 
 **Management:** Ms. Falguni Sanjay Nayar - Founder, Executive Chairperson, MD & CEO; Mr. Padmanabhan  Ganesh - Chief Financial Officer; Mr. Chetan Rajendra Sharma - VP, Group Company Secretary & Compliance Officer; Ms. Adwaita  Nayar - Executive Director; Mr. Anchit  Nayar - Executive Director; Mr. Rajesh  Uppalapati - Chief Technology Officer
 **Valuation:** PE 343.75 | P/B 67.003136 | ROE 0.20768 | D/E 89.469 | Analyst target 364.2143
 
-## New headlines this run (3)
-- [general] [Swiggy Limited (SWIGGY.NS) stock price, news, quote and history - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiWEFVX3lxTE40S1c0N29ob0RTaFVnTXdNWGRDVl9Yc1JWN1RtWVlMaGQ4bktZZVFreEFVX25EeFVMQm9RRUVlcmU0aHFEQjJaM2NWTW5MLVRJU2xyOEtmR04?oc=5) - Yahoo Finance Singapore
-- [general] [Eternal Limited (ETERNAL.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ENWJRUmdzN0pub2ZyMWVhN05QMUlhUmdsTTd0S3BGdlVlVWktQ1BCendvSlIyN1hlQUdrcTRNcm9NaVpLOG9zWUVGLV90cE9FcVFESmFLdlQzQQ?oc=5) - Yahoo! Finance Canada
-- [deals] [Nykaa buys majority stake in Deepika Padukone’s skincare brand - Indian Television Dot Com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNc3VhS1hTN1p1WnA2YU0yR3Bmd0kxallYN2tEbTNuXzVCLTBTaXZEZDN6dDVHTDcxUk5EZHpLNUNOc1h1WlY5MXFwWDZBQko1RVNBd3g5a2ZjUXAyU215OUhVYl85MDNKM0lJUVVHQXFZdzZhQ2NCZ0N0YUFtQ0dUNEZ2enBRcl9Kd0dLNEhBbTd0b3d6cjUyTjc5VQ?oc=5) - Indian Television Dot Com
+## New headlines this run (1)
+- [deals] [Nykaa acquires majority stake in Deepika Padukone’s skincare brand 82 East - TaxGuru](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkRWQWZiQmhGcGJvUVVhZDhqWWkxYktwSlNSUjh5Q3RXTWdmY3R6dmNSOXBxN0U3ckxzZjhYdUVUVW9WQ0lmUlAxS0lJQkN6S0VNeU5jX0p0U0hldkdvUmZ0QUt5WHdzQ2lvakw4UWFqV2RhV2RXZG9tRWE2REhVZFRTWTZjRzROckIxV0RIMW9RSlR2aVpMNUF6YXBPNUFJVjVFWXAxQXhjR2hoR2syeXA1OVk?oc=5) - TaxGuru
 
 _Automated research, not financial advice._
