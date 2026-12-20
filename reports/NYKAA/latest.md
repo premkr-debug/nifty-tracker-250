@@ -1,4 +1,4 @@
-# FSN E-Commerce Ventures Limited (NYKAA) - 20 Dec 2026, 09:37 IST
+# FSN E-Commerce Ventures Limited (NYKAA) - 20 Dec 2026, 13:40 IST
 **Why it is on the watchlist:** Score 6.8: 3M +16%, 6M +35%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ FSN E-Commerce Ventures Limited, through its subsidiaries, manufactures, sells, 
 **Valuation:** PE 343.75 | P/B 67.003136 | ROE 0.20768 | D/E 89.469 | Analyst target 364.2143
 
 ## New headlines this run (1)
-- [deals] [Nykaa acquires majority stake in Deepika Padukone’s skincare brand 82 East - TaxGuru](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkRWQWZiQmhGcGJvUVVhZDhqWWkxYktwSlNSUjh5Q3RXTWdmY3R6dmNSOXBxN0U3ckxzZjhYdUVUVW9WQ0lmUlAxS0lJQkN6S0VNeU5jX0p0U0hldkdvUmZ0QUt5WHdzQ2lvakw4UWFqV2RhV2RXZG9tRWE2REhVZFRTWTZjRzROckIxV0RIMW9RSlR2aVpMNUF6YXBPNUFJVjVFWXAxQXhjR2hoR2syeXA1OVk?oc=5) - TaxGuru
+- [results] [Snapdeal FY26 Revenue Rose While Adjusted EBITDA Loss Widened - Multibagg AI](https://news.google.com/rss/articles/CBMiswFBVV95cUxQUDBremlMU3lQRnRTOURaZDVXRUtsUksxOHhoYmJTcFBGbmlWcGlvcVJPRDFtZndsNDJhUkcza21STG80UEhIWURfMVZJTXh1dnJkWXdRdnJvVkMxYmVpNDdKWkY4YncyaDJ5NDg5cWpteEhmV2tEbGlEN2l6Mi1tby1uNi1Yb2ZDNjdaN2JFMWhqQkg3cWdYRXg4VFBoMzg0VnlNWkdZa0ExUDB0OFVPSDFQUQ?oc=5) - Multibagg AI
 
 _Automated research, not financial advice._
