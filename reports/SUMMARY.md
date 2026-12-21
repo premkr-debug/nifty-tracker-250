@@ -1,11 +1,11 @@
-# Summary - 21 Dec 2026, 14:07 IST
+# Summary - 21 Dec 2026, 15:51 IST
 
 Ranked best -> weakest:
 
 | symbol     |   price | signal   | action   |   score |   new |
 |:-----------|--------:|:---------|:---------|--------:|------:|
-| KALYANKJIL |  683.45 | BUY      | BUY      |     7   |     2 |
-| UNOMINDA   | 1348.3  | BUY      | BUY      |     6   |     2 |
-| INDHOTEL   |  897.2  | BUY      | BUY      |     4.5 |     2 |
-| NYKAA      |  382    | BUY      | BUY      |     4.5 |     1 |
-| GROWW      |  240.52 | BUY      | BUY      |     4.5 |     0 |
+| KALYANKJIL |  684.35 | BUY      | BUY      |     7   |     0 |
+| UNOMINDA   | 1339.2  | BUY      | BUY      |     6   |     0 |
+| GROWW      |  240.98 | BUY      | BUY      |     6   |     1 |
+| INDHOTEL   |  895.85 | BUY      | BUY      |     4.5 |     2 |
+| NYKAA      |  383.65 | BUY      | BUY      |     4.5 |     0 |
