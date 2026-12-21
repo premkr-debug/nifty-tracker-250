@@ -1,4 +1,4 @@
-# FSN E-Commerce Ventures Limited (NYKAA) - 20 Dec 2026, 19:54 IST
+# FSN E-Commerce Ventures Limited (NYKAA) - 21 Dec 2026, 08:01 IST
 **Why it is on the watchlist:** Score 6.8: 3M +16%, 6M +35%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ FSN E-Commerce Ventures Limited, through its subsidiaries, manufactures, sells, 
 **Valuation:** PE 343.75 | P/B 67.003136 | ROE 0.20768 | D/E 89.469 | Analyst target 364.2143
 
 ## New headlines this run (1)
-- [management_regulatory] [FSN E-Commerce Ventures Limited (NYKAA.NS) Stock Price, News, Quote & History - Yahoo Finance](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PYUVoRnVVV29WZ1liZ2xpY1RzQW00Tk5mX3VxeGg1Tk16eWtPV2ExUVhNUV9YUXl4ZDNxS3pnQk5uekhTU2l6OUpzZmpGMDFMOUNV?oc=5) - Yahoo Finance
+- [management_regulatory] [FSN E-Commerce Ventures Limited (NYKAA.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkM1ptNDNjWjdWaW1uUVcxeDJOVDN4UUsxamNZNzRTZjlGNjU1M2NTNXRFZHR6RkpYQ2FheXFlQ09UWDY2Z1JQRHRwMnJ1S1J0UFU5SXl5QQ?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._
