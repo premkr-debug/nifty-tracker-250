@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 21 Dec 2026, 15:51 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 21 Dec 2026, 19:53 IST
 **Why it is on the watchlist:** Score 6.9: 3M +25%, 6M +28%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,8 +14,7 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
 **Valuation:** PE 57.685123 | P/B 9.348618 | ROE 0.16541 | D/E 22.018 | Analyst target 895.7586
 
-## New headlines this run (2)
-- [general] [ROC approves Taj GVK name change to Krishna GVK Luxury Hotels - scanx.trade](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMk9qT2RxajNEN2dBMVVaNFRwTENFS2d6aDVvb282QU4xNVlHVzZlYklRTnhxbF9POGlwbXpYbURmcjNfXzVvNW90OUpoWjJOM05fTmxwTTFjVE9VVVJFUzJmR0d1VDd4VmdDbWtyd1Y3YkRpZ2J4Yzk0b0RxbVAxSlVXdUZidzFYcGM2SUpyQ1ptTzhscElILUpzUElYUUVMdDE0RV8tUnllLW5TRW1ld3lPM1FNc09tREZn?oc=5) - scanx.trade
-- [results] [Indian Hotels recommends ₹3.25 dividend, sets AGM on June 30 - scanx.trade](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYnFtNEpNUUZLeGFabE54MDR5NjVMaE9CX05NeHpGTnBhU1Rhb3l6VzVJaVhLTkFoMmFJbU0zS3ZrdXlSV3JXRVZxQjV3d2hMZmswMjFlQXlrd00wTzdGeE5UUHNqUDF5TUNzXzdUYU9ZZzlSQ2pFNEpWWDU2TUxWU2ZlRTA4VE9Pd3VCUkVaZ1otZzNDSE9DSUxGSmtvUUU3ZGx0a1ZaTkxDcXpzcWVKWVZHcExiSVMzWmVJ?oc=5) - scanx.trade
+## New headlines this run (1)
+- [general] [InterContinental Chennai Mahabalipuram Resort welcomes Nelson Sumit Gomes as director of marketing - ETHospitalityWorld](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRVlaclk0dXZla09YczU2RC0yQV8zODBKbjBuZHdrUGZfQk9HMHNQd0llWHJzLUZXXzhTU2c1WVd5WW43TU5VS1ZaRXRJaXRwQUtVY21KZ3dCd3NlUGJmSGlRNWJTVEt2aTl2dUc2TFNtQWNNX2M2V0NyNDAxbWZqVGhxRTNhMU53RTR6MUdwUW8tdGppX2NYNUkzT0Q4YWtlTHdsNHdBSUFERHJZZ2NWWHNuZ3dGWHhTT0hYT1R6LThGaklHZVNaVXZ0ZUJHRkdka0dQcXNOLTlpb2ctMjRoNVNUaTFEeGt3bUxsZDZXbUJZUG9melVycGdhSnB3Z9IBgwJBVV95cUxOTDR6OUI4MkVlV1JfUjlkeG81QXJyU2ZvTFFEanJXalZmcWpXa20ySzB2UVdUS0Vja3lZRTM1VWFRTGtZWUJQaEduYm1JTk5ERUhLUF94OC15SFdSYWxvNlc5TU4wZldReEZpa3BFNi13NzNvUVQ4akQ1aWhJNW02RTY0V1c4QklHWkNBN0QwcHNVRS1BWlVucUZON0tULWJwMmFGek10OXczejA2ZVJ5RnJtVjAtZnE0QUV2WDlOSFJfNWZRVkZveTdlQVA0MnBUSWVTclFBa3lQc3VET0dPOTh5U2g0YmtyeUduUVpiZVV5bUhlVmpYTzMxcDFSMFlEN1B3?oc=5) - ETHospitalityWorld
 
 _Automated research, not financial advice._

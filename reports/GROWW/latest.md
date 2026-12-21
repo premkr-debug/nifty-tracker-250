@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 21 Dec 2026, 15:51 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 21 Dec 2026, 19:53 IST
 **Why it is on the watchlist:** Score 6.8: 3M +24%, 6M +19%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,7 +14,6 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Management:** Mr. Lalit  Keshre - CEO & Whole Time Director; Mr. Ishan  Bansal - CFO & Whole-Time Director; Mr. Harsh  Jain - COO & Whole-Time Director; Mr. Neeraj  Singh - CTO & Whole-Time Director; Kunalraj Singh Chhabra - Head of Investor Relations; Mr. Ashutosh Ashok Naik - Chief Compliance Officer
 **Valuation:** PE 54.031387 | P/B 12.919793 | ROE 0.28331 | D/E 0.661 | Analyst target 238.33333
 
-## New headlines this run (1)
-- [products] [Groww promoter Fortune First Trust pledges 25 lakh shares to ABC - scanx.trade](https://news.google.com/rss/articles/CBMivAFBVV95cUxQd0d3S3otT1Bvb3ZTbUFDd3JkZEhDdlBXcjd1MkNkamppRHBLQlRuNTd0SEdhWHEzNkNXVjJLQ0JyOVdmSzllSWJkZlRuRlFVTE8zOEhwN3k3bWF6NzNsTWlZdkRTR09Md0VnY0dkWkl6NExoanMtTUN5QTlTRHNCYkx2b3pac2dqZVRvOVJob3REU3hLNk5faUs1WHRGNXBCSWFMaWU0SVNiUFhGVkNCaVo4bEhuTjhORDBESA?oc=5) - scanx.trade
+## New headlines this run (0)
 
 _Automated research, not financial advice._
