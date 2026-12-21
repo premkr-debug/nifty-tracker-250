@@ -1,20 +1,19 @@
-# FSN E-Commerce Ventures Limited (NYKAA) - 21 Dec 2026, 08:01 IST
+# FSN E-Commerce Ventures Limited (NYKAA) - 21 Dec 2026, 09:52 IST
 **Why it is on the watchlist:** Score 6.8: 3M +16%, 6M +35%, fundamentals +3, news +0
 
 ## Signal: **BUY**
-Score +3.5 (technical +3, fundamental +2, news -1 x1.5)  Confidence: low (no AI analysis)
+Score +4.5 (technical +3, fundamental +3, news -1 x1.5)  Confidence: low (no AI analysis)
 
-**Price:** Rs385.0  | 1M +7.6% | 3M +18.9% | 1Y +54.3% | 3Y +124.5%
-**Yearly returns:** {'year_-1_to_-0': 54.3, 'year_-2_to_-1': 48.5}  | Max drawdown 3Y -30% | RSI 63
+**Price:** Rs377.0  | 1M +3.6% | 3M +13.5% | 1Y +50.1% | 3Y +118.3%
+**Yearly returns:** {'year_-1_to_-0': 50.1, 'year_-2_to_-1': 50.3}  | Max drawdown 3Y -30% | RSI 60
 **Trend:** price above 200-DMA; 52W range Rs235-385
 
 ## Company
 FSN E-Commerce Ventures Limited, through its subsidiaries, manufactures, sells, and distributes beauty and lifestyle products in India and internationally. It operates through three segments: Beauty, Fashion, and Others. The company offers makeup for face, eyes, lips, and nails, as well as makeup palettes and tools and brushes; body, eye lip, sun, and hands and feet care products, as well as moisturizers, serums, cleansers, masks, toners, skin tools and supplements, neck creams, Korean beauty products, and specialized skincare; hair care and styling products, as well as tools and accessories; appliances; bath and shower, feminine hygiene, female and male grooming products, hygiene essentials, and oral care; and natural products. It also provides diaper essentials, baby accessories and hygiene, nursing and feeding items, and products for moms; health and wellness, including beauty boosters, daily nutrition, mind and mood, fitness and recovery, intimate wellness, herbal and ayurvedic, and women's health products; men essentials; fragrances; and lingerie, watches, sunglasses, bags, footwear, jewellery, and home essentials. In addition, the company offers marketing support services. It sells its products under various brand names through online portals or websites, such as e-commerce, m-commerce, internet, and intranet, as well as physical stores, stalls, and general and modern trade. The company was incorporated in 2012 and is based in Mumbai, India.
 
 **Management:** Ms. Falguni Sanjay Nayar - Founder, Executive Chairperson, MD & CEO; Mr. Padmanabhan  Ganesh - Chief Financial Officer; Mr. Chetan Rajendra Sharma - VP, Group Company Secretary & Compliance Officer; Ms. Adwaita  Nayar - Executive Director; Mr. Anchit  Nayar - Executive Director; Mr. Rajesh  Uppalapati - Chief Technology Officer
-**Valuation:** PE 343.75 | P/B 67.003136 | ROE 0.20768 | D/E 89.469 | Analyst target 364.2143
+**Valuation:** PE 336.60715 | P/B 65.61086 | ROE 0.20768 | D/E 89.469 | Analyst target 364.2143
 
-## New headlines this run (1)
-- [management_regulatory] [FSN E-Commerce Ventures Limited (NYKAA.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkM1ptNDNjWjdWaW1uUVcxeDJOVDN4UUsxamNZNzRTZjlGNjU1M2NTNXRFZHR6RkpYQ2FheXFlQ09UWDY2Z1JQRHRwMnJ1S1J0UFU5SXl5QQ?oc=5) - Yahoo! Finance Canada
+## New headlines this run (0)
 
 _Automated research, not financial advice._
