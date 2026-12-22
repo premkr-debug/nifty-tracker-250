@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 22 Dec 2026, 15:43 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 22 Dec 2026, 19:52 IST
 **Why it is on the watchlist:** Score 6.9: 3M +25%, 6M +28%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,7 +15,7 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Valuation:** PE 57.247265 | P/B 9.277657 | ROE 0.16541 | D/E 22.018 | Analyst target 900.069
 
 ## New headlines this run (2)
-- [general] [IHCL SIGNS A GATEWAY HOTEL IN VELLORE, TAMIL NADU - The Indian Hotels Company Limited (IHCL)](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSjlQbzJFQjV1REt1Qk5PNDNYbU0yWXdCdkE3RlJYNHZMb19Gbl9pZmpKV215c0U3M0o4Ny1qSkRCZ1hjdE5xRkRnNW96LTMwS19LTVZIVGxzOEZxVUI0d3Y0S3RlQTQ1cF93Skc0Y0RYOU9iT3NnSXF3bWtaRERtTDdFaFVGOEtWU1hpaQ?oc=5) - The Indian Hotels Company Limited (IHCL)
-- [general] [Taj Vivanta Hotel Near Vizag Airport Opens Dec 23 - https://vizagtvupdates.in/](https://news.google.com/rss/articles/CBMidEFVX3lxTE83Z2J2cDZvS21paUIwSW04RzFvT05tTkNJbW5JVzhheEZBNmJLTUZHQWxVbGlyc3FwZHh6N25NdE5LX2EyLV8xcVlKTHVxOGh4d2NYLURTdjk0cGVpaWgxcHRnRDU1dmNVQ2RxdzJHa3JDUVV5?oc=5) - https://vizagtvupdates.in/
+- [general] [IHCL Signs a Gateway Hotel in Vellore, Tamil Nadu - Hospitality Net](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkE4REZ4Mi1sdnNzTWpCeGROSWVuT2tDbktndEdGSGFaQXkxdXNQTGlKUGozSDUtNzNiQU03MGFKaFhiUGQzLXd0UkJ3RU95Ylc1a28zRXpLdVJ6T3dFV3h4VlhuZXNkeVp2dUpnR1pxWi10YWRfeWRUUDlRN3pMa2JMdFFYeWdvbFdRVUJYTnZVVUVIdU1MRF9MdmRpRDNLMnlN?oc=5) - Hospitality Net
+- [general] [Aces of Space 2026 takes a step towards greater transparency with its first ever live jury session - Architect and Interiors India](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbGQxVHRUa1k4R1hOcEROd05uVlJmcWw2Ui1yOWt1YUpvYWpMam0wT0E3bnZVVHAzMjFPaXpXVW1CenVYVHlaaXV5T2NVRVF4V2U4dE1sU2xpS2FhWEFGTU5ucnAteHNER1UzX3NPUXVYODdqWFdNYUNFQVdZbGpBT2piX3VCbUpOSHhpT3JMUUEza21ibVkxclZPOGpwam5RMmpHME5XY3FKUHlLTEVpVVdfZTlxa2Zwa2lHRGdFMUpwbWVGU3VJYmw5REdZbUZldFFqZWRtWXBnbWR1NTR6a0tn?oc=5) - Architect and Interiors India
 
 _Automated research, not financial advice._
