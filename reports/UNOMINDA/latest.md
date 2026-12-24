@@ -1,4 +1,4 @@
-# Uno Minda Limited (UNOMINDA) - 24 Dec 2026, 15:43 IST
+# Uno Minda Limited (UNOMINDA) - 24 Dec 2026, 19:51 IST
 **Why it is on the watchlist:** Score 6.8: 3M +19%, 6M +30%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ Uno Minda Limited, together with its subsidiaries, manufactures and supplies aut
 **Valuation:** PE 58.526962 | P/B 10.359518 | ROE 0.19396 | D/E 37.171 | Analyst target 1436.8948
 
 ## New headlines this run (1)
-- [results] [UNO Minda Limited Market Cap – NSE:UNOMINDA - TradingView](https://news.google.com/rss/articles/CBMie0FVX3lxTE5OSUlfZ0w1Y3ZkbzZiakZCOGR5aXk5OVY4V1Jqd3ZwbnZfdWJXTGNHN1hqTGg0ZmJXck9hRTlPQ2UzYjdVUFNLRFJ2OG5weEtXcm5ya3dJWk85YnY3a1BFTUFuWkppM1U3OEtaVUp3dkdkN3RGaEt4dWZGTQ?oc=5) - TradingView
+- [general] [Uno Minda completes full redemption of ₹100 crore commercial paper - scanx.trade](https://news.google.com/rss/articles/CBMivwFBVV95cUxNSC1fcUxyM0FObDRoY2xGbDVPVDNvWVJuZzdDUXRiU19SY0d5WVF0d0RGM1ZlTlJ3OE5NV01KRWJwSGZDdzBxTHdwdU91WTNTNHlCVzVxZkFjVUFia2Vyc05vOXU3Y3JEZ3p0akd4TmRvWjZXZ1AzTTZrNFI2R01qVmFONlRuV25lSF8yTmdTTm1GZm9mN09pOWVVRGtzQzB2YjNyeVEtUFU4R0J4Qm5XNFpzQWJKT1N2ZHFEWGlZMA?oc=5) - scanx.trade
 
 _Automated research, not financial advice._

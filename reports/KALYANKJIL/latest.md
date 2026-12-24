@@ -1,4 +1,4 @@
-# Kalyan Jewellers India Limited (KALYANKJIL) - 24 Dec 2026, 15:43 IST
+# Kalyan Jewellers India Limited (KALYANKJIL) - 24 Dec 2026, 19:51 IST
 **Why it is on the watchlist:** Score 7.9: 3M +22%, 6M +85%, fundamentals +4, news +0
 
 ## Signal: **BUY**
