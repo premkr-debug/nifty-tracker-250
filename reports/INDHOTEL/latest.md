@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 25 Dec 2026, 09:52 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 25 Dec 2026, 13:56 IST
 **Why it is on the watchlist:** Score 6.9: 3M +25%, 6M +28%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,6 +14,8 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
 **Valuation:** PE 56.66452 | P/B 9.183215 | ROE 0.16541 | D/E 22.018 | Analyst target 905.5714
 
-## New headlines this run (0)
+## New headlines this run (2)
+- [general] [IHCL Opens Ginger Vadodara, Sayajigunj; Strengthens Presence in Gujarat - Travel World Online](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYTVOWnh0dEtyTTBGYm1uRjZSaGFTZnFjb2t5cV9FU3FnYnFNUmloLTJSUTRTdEFnZFNUOUhhb1NCSWJhMm0xaHhYZDNZNy1lTXpsUC1GazVyamNWd2JyamdISGtjZExhWTgtUmZOS1NtRzJpbUYxUklfdnRqd2EyMFlyYmNvRFd0NjRXbXFNc2ZoLTJPYzJfVzZsc2NpY3hj?oc=5) - Travel World Online
+- [general] [Top 10 Best Hotel Channel Manager Software In India In 2027 - Inventiva](https://news.google.com/rss/articles/CBMimwFBVV95cUxOYWw5VnpOalg3RnRoTTFyQ1Z1ZjFLVE91XzN2bm1GWDZXakxVRlQ4R0JWWXFsN1cyOGkxWlEycWxBM2lfdVNRR2dfNWZKMVduQzEtWnRHMTQyRTJRQVhlemJaQ3pCVzNJeEJud0FtU3M5alpQdVQ3R2E3UWViMlZ4Vlg3QmVPTkVIT3R0eHJaeWJDU2t4cFpjYTlpWQ?oc=5) - Inventiva
 
 _Automated research, not financial advice._
