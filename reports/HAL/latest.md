@@ -1,4 +1,4 @@
-# Hindustan Aeronautics Limited (HAL) - 26 Dec 2026, 09:41 IST
+# Hindustan Aeronautics Limited (HAL) - 26 Dec 2026, 13:43 IST
 **Why it is on the watchlist:** Score 8.4: 3M +17%, 6M +30%, fundamentals +3, news +1
 
 ## Signal: **BUY**
@@ -12,10 +12,10 @@ Score +9.0 (technical +3, fundamental +3, news +2 x1.5)  Confidence: low (no AI 
 Hindustan Aeronautics Limited engages in the design, development, manufacture, repair, overhaul, upgrade, and servicing of aircraft, helicopters, aero-engines, avionics, accessories, and aerospace structures in India and internationally. It serves national and international defense customers, as well as civil customers. Hindustan Aeronautics Limited was incorporated in 1963 and is based in Bengaluru, India.
 
 **Management:** Mr. Ravi  Kota - Chairman & MD; Dr. Barenya  Senapati - CFO, Director of Finance & Director; Mr. Shailesh  Bansal - Company Secretary & Compliance Officer; Mr. M.G.  Balasubrahmanya - Director of HR & Whole Time Director; Mr. P. B. Rangarao - Director of Operations & Additional Director; Ms. Nirmala  S - Executive Director (Tech) and Chief Designer of RWR&DC
-**Valuation:** PE 39.606586 | P/B 8.631396 | ROE 0.23639 | D/E 0.023 | Analyst target 5835.769
+**Valuation:** PE 39.94934 | P/B 8.631396 | ROE 0.23639 | D/E 0.023 | Analyst target 5835.769
 
 ## New headlines this run (2)
-- [general] [Indian Air Force hosts grand air show in Jaipur - News On AIR](https://news.google.com/rss/articles/CBMifkFVX3lxTE1XTFhMUVhEbGU0ckhBTFM0cGMxYXpmbjUyQ09Vb1M0SC1aa2k1cmFhQUFSUFNrMHJ1cUdtRG5uLVU1WVZiUmFxdGQ4cXNBNzNzRVUxRDNGbmlGVEZDLVAyQTB5X29Gemlmb3lLbXdTVnZYU1dzUjNSTGpwYzM5QQ?oc=5) - News On AIR
-- [management_regulatory] [PDAS 2026: Chennai to Host Peninsula Defence and Aerospace Summit on November 20 - 21 - LiveChennai](https://news.google.com/rss/articles/CBMickFVX3lxTE53U2VXbzFZWTlaTUJycmF0TllFVGVqa0l2MUJBZUx6WFBfMTg3TXFSZnZUajJteGZBQjROVUNibmpfV0toNk5QT3JtVHMxTGdHT29qLV9zRmhVejBzUC1aRTVBMmwtS3drRDNlSGtTb1RUZw?oc=5) - LiveChennai
+- [deals] [HAL Share Price - Upstox](https://news.google.com/rss/articles/CBMickFVX3lxTE4tUFdRZEtFZklMX2N5Q05VdGhNdHpnUWZCcUN6TUlYZVN1V0M3WUZMa2dhY01yS1Y5NDJYMnFKdERnamZ6b1dwQm9LSVVtSmFBekZaTzhhYi1MR3lvRFREMzJmdFlaR3FWOWxqMTRoWW5Fdw?oc=5) - Upstox
+- [products] [Rajnath Singh urges DPSUs to focus on indigenous R&D, advanced manufacturing and global competitiveness - DD News](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYlRhTlNFN0RMWlVsVGpGTGxwQzVueWhIOEVIeHZHRElfam1abHozNHlEejlLZnM2YnhmT0FLMXAtRHFqeGNUUGJ6cnlYc1l6Y1pXQlpiRHNiV1Fsb25mcU0wbHlKZWNzZTdGRzdyaG5mekpYc3FkUjB4azc3UmIwTDJ0a1ZrLWNfWHF3THc4TEpoUGpUSmloVndmYVZTX0JxV2MzbmwycXVQN1VJYmZrLWRpZEs0bUM1R3hyY1M0c3Z5TlNSYUE?oc=5) - DD News
 
 _Automated research, not financial advice._
