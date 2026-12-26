@@ -1,4 +1,4 @@
-# Hindustan Aeronautics Limited (HAL) - 26 Dec 2026, 13:43 IST
+# Hindustan Aeronautics Limited (HAL) - 26 Dec 2026, 15:29 IST
 **Why it is on the watchlist:** Score 8.4: 3M +17%, 6M +30%, fundamentals +3, news +1
 
 ## Signal: **BUY**
@@ -14,8 +14,7 @@ Hindustan Aeronautics Limited engages in the design, development, manufacture, r
 **Management:** Mr. Ravi  Kota - Chairman & MD; Dr. Barenya  Senapati - CFO, Director of Finance & Director; Mr. Shailesh  Bansal - Company Secretary & Compliance Officer; Mr. M.G.  Balasubrahmanya - Director of HR & Whole Time Director; Mr. P. B. Rangarao - Director of Operations & Additional Director; Ms. Nirmala  S - Executive Director (Tech) and Chief Designer of RWR&DC
 **Valuation:** PE 39.94934 | P/B 8.631396 | ROE 0.23639 | D/E 0.023 | Analyst target 5835.769
 
-## New headlines this run (2)
-- [deals] [HAL Share Price - Upstox](https://news.google.com/rss/articles/CBMickFVX3lxTE4tUFdRZEtFZklMX2N5Q05VdGhNdHpnUWZCcUN6TUlYZVN1V0M3WUZMa2dhY01yS1Y5NDJYMnFKdERnamZ6b1dwQm9LSVVtSmFBekZaTzhhYi1MR3lvRFREMzJmdFlaR3FWOWxqMTRoWW5Fdw?oc=5) - Upstox
-- [products] [Rajnath Singh urges DPSUs to focus on indigenous R&D, advanced manufacturing and global competitiveness - DD News](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYlRhTlNFN0RMWlVsVGpGTGxwQzVueWhIOEVIeHZHRElfam1abHozNHlEejlLZnM2YnhmT0FLMXAtRHFqeGNUUGJ6cnlYc1l6Y1pXQlpiRHNiV1Fsb25mcU0wbHlKZWNzZTdGRzdyaG5mekpYc3FkUjB4azc3UmIwTDJ0a1ZrLWNfWHF3THc4TEpoUGpUSmloVndmYVZTX0JxV2MzbmwycXVQN1VJYmZrLWRpZEs0bUM1R3hyY1M0c3Z5TlNSYUE?oc=5) - DD News
+## New headlines this run (1)
+- [general] [HAL to hand over LCA Tejas trainers, HTT-40 aircraft to IAF, Dhruv-NG helicopters to Pawan Hans - DD News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObktaUndqb3ZkSXh1WGtDMzNMcjNJM1VVTGFxUmNic1NOWXRiUjNmVjZMd0JKU1NxaVBzVS1heDJKek1fdU81Uy03c1JoRTI1N3FWQTdsMDgwVnBpZnJYeFFxeTVRVEl4c1pkQTdtRFpySHhhOVJVR0xWSnJzZkNVaHZwMDg3amJVVksyRXYtSlo5UmV3YlBqNzNGc0NHQmdSemJCamprbU1JY1V3SGFTWFBwbFlPMFlqeEc4?oc=5) - DD News
 
 _Automated research, not financial advice._
