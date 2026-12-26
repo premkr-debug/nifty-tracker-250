@@ -1,10 +1,10 @@
-# Summary - 26 Dec 2026, 15:29 IST
+# Summary - 26 Dec 2026, 19:35 IST
 
 Ranked best -> weakest:
 
 | symbol     |   price | signal   | action   |   score |   new |
 |:-----------|--------:|:---------|:---------|--------:|------:|
-| HAL        | 5678    | BUY      | BUY      |       9 |     1 |
+| HAL        | 5678    | BUY      | BUY      |       9 |     6 |
 | KALYANKJIL |  717.3  | BUY      | BUY      |       7 |     0 |
 | ANTHEM     | 1068.2  | BUY      | BUY      |       6 |     1 |
 | MCX        | 3940    | BUY      | BUY      |       6 |     0 |
