@@ -1,4 +1,4 @@
-# Kalyan Jewellers India Limited (KALYANKJIL) - 27 Dec 2026, 07:47 IST
+# Kalyan Jewellers India Limited (KALYANKJIL) - 27 Dec 2026, 09:47 IST
 **Why it is on the watchlist:** Score 8.0: 3M +23%, 6M +91%, fundamentals +4, news +0
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ Kalyan Jewellers India Limited, together with its subsidiaries, engages in the m
 **Valuation:** PE 46.307297 | P/B 11.147546 | ROE 0.26738 | D/E 92.305 | Analyst target 827.7
 
 ## New headlines this run (1)
-- [results] [Titan Company Limited (TITAN.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zRlJqQXBHaTBsVmc5LVZDajFBZTVkYnlMZFlOeFZkMUlmZDNhZEtuaTFnQWMwVElfbGxyNFFFR1JxZUI5VkR1WndaOFhKN3FoV2VHeHhHYw?oc=5) - Yahoo! Finance Canada
+- [results] [Kalyan Jewellers India Limited (KALYANKJIL.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LV2dEeXlvRnYtb2x3ZFEycHhxSFZET0xCSXNtY1BwV184SThxT0toRklhek9UbWQ3Ti0zRWh1bTZqaWRVcTVadTRjVy1vdWR1V2xKTDBsbTdlNktRanc?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._
