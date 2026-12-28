@@ -1,4 +1,4 @@
-# Anthem Biosciences Limited (ANTHEM) - 28 Dec 2026, 17:33 IST
+# Anthem Biosciences Limited (ANTHEM) - 28 Dec 2026, 23:33 IST
 **Why it is on the watchlist:** Score 6.9: 3M +21%, 6M +39%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,6 +14,7 @@ Anthem Biosciences Limited operates as a contract research, development, and man
 **Management:** Mr. Ajay  Bhardwaj B.Tech., M.S - Founder, Chairman, MD & CEO; Mr. Ishaan  Bhardwaj - President; Mr. K. Ravindra Chandrappa - Co-Founder, COO, Whole-Time Director & Executive Director; Mr. Mohammed Gawir Baig - Chief Financial Officer; Dr. Ganesh  Sambasivam - Chief Scientific Officer, Whole-time Director & Executive Director; Ms. Divya  Prasad - Company Secretary & Compliance Officer
 **Valuation:** PE 98.69686 | P/B 18.353844 | ROE 0.20352 | D/E 1.255 | Analyst target 1015.125
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [general] [Anthem Biosciences Trading Window Closure January 2027 - Kalkine India](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjNVSUVmbER6U0p3eGZ5MEVWZHhKTTA2YWJPbjN6RjFPTEtfMnVvRGZkVks1cUlLOVptcXBNT1R0NHFiWE1neS1zckFjVDFnNkpVS1BkZjZ1RU8xMWpjY3hFUU5ZQnZncHpEbjZwdl96OGxUcE41SUlJZlZaRVExckFESDhmMkxRUi03d2FJLXRUNzhYSkRrWWFMN2ptVjZ2d3RvZGRPTTF0SXhoU2NPQTlTQkpWc19sYVJZamVORDgwb2xOVXJKdFkyRmhsUQ?oc=5) - Kalkine India
 
 _Automated research, not financial advice._
