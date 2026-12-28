@@ -1,12 +1,12 @@
-# Anthem Biosciences Limited (ANTHEM) - 28 Dec 2026, 23:33 IST
+# Anthem Biosciences Limited (ANTHEM) - 29 Dec 2026, 01:43 IST
 **Why it is on the watchlist:** Score 6.9: 3M +21%, 6M +39%, fundamentals +3, news +0
 
-## Signal: **BUY**
-Score +6.0 (technical +3, fundamental +3, news +0 x1.5)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score +0.0 (technical -3, fundamental +3, news +0 x1.5)  Confidence: low (no AI analysis)
 
-**Price:** Rs1067.9  | 1M +8.5% | 3M +20.6% | 1Y +60.1% | 3Y +46.2%
-**Yearly returns:** {'year_-1_to_-0': 60.1}  | Max drawdown 3Y -31% | RSI 44
-**Trend:** price above 200-DMA; 52W range Rs591-1102
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan}  | Max drawdown 3Y -31% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs591-1102
 
 ## Company
 Anthem Biosciences Limited operates as a contract research, development, and manufacturing organization in India, rest of Asia, North America, Europe, and internationally. It operates in two segments: Contract Manufacturing, Development & Discovery Services; and Speciality Ingredients. The company offers contract research development and manufacturing services, such as end-to-end services across the new chemical entity and new biological entity lifecycles, as well as engages in contract research, development, and manufacturing of development batches of molecules used for clinical trials up to commercial manufacturing for small molecules and biologics. It also manufactures and sells specialized fermentation-based active pharmaceutical ingredients, including probiotics, enzymes, peptides, nutritional actives, vitamin analogues, and biosimilars. The company was incorporated in 2006 and is based in Bengaluru, India.
@@ -15,6 +15,6 @@ Anthem Biosciences Limited operates as a contract research, development, and man
 **Valuation:** PE 98.69686 | P/B 18.353844 | ROE 0.20352 | D/E 1.255 | Analyst target 1015.125
 
 ## New headlines this run (1)
-- [general] [Anthem Biosciences Trading Window Closure January 2027 - Kalkine India](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjNVSUVmbER6U0p3eGZ5MEVWZHhKTTA2YWJPbjN6RjFPTEtfMnVvRGZkVks1cUlLOVptcXBNT1R0NHFiWE1neS1zckFjVDFnNkpVS1BkZjZ1RU8xMWpjY3hFUU5ZQnZncHpEbjZwdl96OGxUcE41SUlJZlZaRVExckFESDhmMkxRUi03d2FJLXRUNzhYSkRrWWFMN2ptVjZ2d3RvZGRPTTF0SXhoU2NPQTlTQkpWc19sYVJZamVORDgwb2xOVXJKdFkyRmhsUQ?oc=5) - Kalkine India
+- [general] [Anthem Biosciences Announces Trading Window Closure From January 1, 2027 - TipRanks](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXhsTTFMZHpuOVBwME95S2ZyZjMyQ05XMG4xSElFRG1YR0NoUlhkaWh5RXZpaDdZVDU4Uk5qU0thbGRkaVJQYkQ5U2FzU2tjcHZibzVESW9zMmJnMjNRZ2hhb2lVbFdZQkRKMXVmVVJUQ2llVFNmTjRoMlJmLXhDaVJOdGN4eHdlc25JUkFNWXNVaVRpMGlpS3Z2UVNLYUxNSUtQV2JQQlh1ODU4Ty1oajRLUFg3c2NDOUxaTEJycXM?oc=5) - TipRanks
 
 _Automated research, not financial advice._
