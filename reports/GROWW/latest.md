@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 29 Dec 2026, 01:43 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 29 Dec 2026, 04:59 IST
 **Why it is on the watchlist:** Score 6.9: 3M +27%, 6M +20%, fundamentals +3, news +0
 
 ## Signal: **HOLD**
