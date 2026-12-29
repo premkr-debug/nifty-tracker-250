@@ -1,4 +1,4 @@
-# Multi Commodity Exchange of India Limited (MCX) - 29 Dec 2026, 16:57 IST
+# Multi Commodity Exchange of India Limited (MCX) - 29 Dec 2026, 21:24 IST
 **Why it is on the watchlist:** Score 6.9: 3M +17%, 6M +39%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,8 +14,7 @@ Multi Commodity Exchange of India Limited, a commodity derivatives exchange, pro
 **Management:** Ms. Praveena  Rai - MD, CEO & Director; Mr. Chandresh  Shah - Chief Financial Officer; Mr. Sunil Gianchand Batra - Chief Technology Officer; Mr. Manoj  Jain - Executive Director of Regulatory, Compliance, Risk Management & Investor Grievances & Director; Ms. Kavita  Shrivastav - Chief Human Resources Officer; Mr. Dalvani Ganapathi Praveen - Chief Risk Officer
 **Valuation:** PE 66.75294 | P/B 19.790586 | ROE 0.44389 | D/E 0.182 | Analyst target 4110.0
 
-## New headlines this run (2)
-- [deals] [MCX schedules 24th AGM for September 17, recommends ₹8 dividend - scanx.trade](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTHd0WHhJZmRremxMbkxXQ0ZFMHB5cVVObnJCUW05ZHVLNjBYTks0LVg2cXlCa1ZYaVN5cElFbWVwZWNGcFdNczRMMkdYZ3ZQLUFEMGdmeEw4WGt1R2JOUHREbnBKRlVybUNibmhndmc1cHU4MGR2VGNjeGhxR0N6bFF2dTJ4Rk9jd0t3Qndvb3hJMjdLY3dZODFBVUxNU1NHcjhhei02U3BYb3dDaHN2cjdmTzE?oc=5) - scanx.trade
-- [results] [MCX shareholders approve ratification of two executive director appointments - scanx.trade](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdlhoUTBnTFJEeS13Z1NZclZ5aG9YWXFzeV95S3NqUnFFcXlPV3JZSy1yNzAxYk9FNmpVQU8xSHlEc2pqQUFYSnJpcG11VXZnWkxZY3owVERjd1JIQU9QYjJfenNoQ25qYllFbVRKVHJBZFBvUGpQTUZlbGFKS1RYNEVXMk5BNVlBNlNGaDJrV3ZRU0ZOMTlZZWdwa1ozTEV2ZkNka3RIY29ZUW1jdElvWW9RSFRxTkpQ?oc=5) - scanx.trade
+## New headlines this run (1)
+- [general] [MCX plans ₹200 crore investment to launch coal and mineral trading platforms - scanx.trade](https://news.google.com/rss/articles/CBMixAFBVV95cUxPM0F0cmVFRFlQdENMQ0JydFhCWExTS1ZicnRYcEYtNU5WUEhfMkZOVGtwSWNnLWNFUW9wQksyNExEMl9mM1ltSTloSlJTRHozWjNOMXZzanpWZ21lZkpvcW5KZ3FKM3lQYjdJVXdGQS1CR3RjT0pmWW5pTzN3YzZRVEZBV2MzT1c2eXVVQWhSY0QzZm0wQVg0WTF1cUdoU2FxZWFGbFBHRFZmSnlqeF9QOEd2eW5LdXhXcC0ya2NRMWh5eDFP?oc=5) - scanx.trade
 
 _Automated research, not financial advice._
