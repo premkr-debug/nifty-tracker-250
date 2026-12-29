@@ -1,8 +1,8 @@
-# Multi Commodity Exchange of India Limited (MCX) - 29 Dec 2026, 21:24 IST
+# Multi Commodity Exchange of India Limited (MCX) - 29 Dec 2026, 22:57 IST
 **Why it is on the watchlist:** Score 6.9: 3M +17%, 6M +39%, fundamentals +3, news +0
 
 ## Signal: **BUY**
-Score +6.0 (technical +3, fundamental +3, news +0 x1.5)  Confidence: low (no AI analysis)
+Score +7.5 (technical +3, fundamental +3, news +1 x1.5)  Confidence: low (no AI analysis)
 
 **Price:** Rs3869.0  | 1M -5.7% | 3M +16.4% | 1Y +88.1% | 3Y +515.0%
 **Yearly returns:** {'year_-1_to_-0': 88.1, 'year_-2_to_-1': 52.2}  | Max drawdown 3Y -35% | RSI 35
@@ -15,6 +15,6 @@ Multi Commodity Exchange of India Limited, a commodity derivatives exchange, pro
 **Valuation:** PE 66.75294 | P/B 19.790586 | ROE 0.44389 | D/E 0.182 | Analyst target 4110.0
 
 ## New headlines this run (1)
-- [general] [MCX plans ₹200 crore investment to launch coal and mineral trading platforms - scanx.trade](https://news.google.com/rss/articles/CBMixAFBVV95cUxPM0F0cmVFRFlQdENMQ0JydFhCWExTS1ZicnRYcEYtNU5WUEhfMkZOVGtwSWNnLWNFUW9wQksyNExEMl9mM1ltSTloSlJTRHozWjNOMXZzanpWZ21lZkpvcW5KZ3FKM3lQYjdJVXdGQS1CR3RjT0pmWW5pTzN3YzZRVEZBV2MzT1c2eXVVQWhSY0QzZm0wQVg0WTF1cUdoU2FxZWFGbFBHRFZmSnlqeF9QOEd2eW5LdXhXcC0ya2NRMWh5eDFP?oc=5) - scanx.trade
+- [general] [MCX revenue surges 88% to ₹702 crore in Q1FY27 on strong ADT growth - scanx.trade](https://news.google.com/rss/articles/CBMitwFBVV95cUxQN3VBb1VOUmF5VGpxWFhCSkpwWkZDd2o4aVNNQkVsXy16M1RtZHI4dVEtZmhQNHZMWmJWeW52aFhZT2tYbmZ2b0gxaU5UenpjVy1Zd0FHN25jV21jMDNfU3BMOWs1MjBxTnctbGpuMDFsbGNfOVVHcE5SNzd6VzRvMURJVklSbDE3UGc5dm1DZW5YZ1V3eFM1eWgzUTlPaXZPNzdLTVJ0UXBva2Z0ZHRaMDlGSGJPWG8?oc=5) - scanx.trade
 
 _Automated research, not financial advice._
