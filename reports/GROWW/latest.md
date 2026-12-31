@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 31 Dec 2026, 16:54 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 31 Dec 2026, 21:07 IST
 **Why it is on the watchlist:** Score 6.9: 3M +27%, 6M +20%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Valuation:** PE 58.177567 | P/B 13.349774 | ROE 0.28331 | D/E 0.661 | Analyst target 241.66667
 
 ## New headlines this run (1)
-- [general] [Groww Shares Slip a Day After Hitting Record High - Equitypandit](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUp6YlA2UzNhVWVoaDFDSEZYWGtEbmpvYkxYN1NiT0pFTGwtSFF2SUNkTmwwZmtZLUpOUTNvX1ZrOWZ3d0NEOGVEc2E2TkN5Q3c3akQ2UjVqbjNYQ3pLVXpvdFVIU0RYU0ZOSmtDWVBLUXlSSDhWaTZtVWJMQTU4bl84YUVIM0JNb1VYcHRiaGlJZw?oc=5) - Equitypandit
+- [general] [Billionbrains Garage Ventures Limited (GROWW.NS) interactive stock chart - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OdzBYREtFNzZWY1BzdWFCdHloOS1ZWnpRQ3JVSm5SaVpWdzR1ZFRhYmV3cXV1dldYNzUtNHZGdkpDYXRNNlZhQ1J5MlhsakZnZERhRnFYYTZyWXIzVnpF?oc=5) - Yahoo Finance UK
 
 _Automated research, not financial advice._
