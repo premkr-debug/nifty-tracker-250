@@ -1,11 +1,11 @@
-# Summary - 01 Jan 2027, 14:20 IST
+# Summary - 01 Jan 2027, 17:06 IST
 
 Ranked best -> weakest:
 
 | symbol     |   price | signal   | action   |   score |   new |
 |:-----------|--------:|:---------|:---------|--------:|------:|
-| KALYANKJIL |  697    | BUY      | BUY      |       7 |     0 |
-| HAL        | 5387    | BUY      | BUY      |       6 |     7 |
-| ANTHEM     | 1046.7  | BUY      | BUY      |       6 |     0 |
-| MCX        | 4044.5  | BUY      | BUY      |       6 |     1 |
-| GROWW      |  250.07 | BUY      | BUY      |       6 |     1 |
+| KALYANKJIL |  695    | BUY      | BUY      |     7   |     0 |
+| MCX        | 4023    | BUY      | BUY      |     6   |     0 |
+| ANTHEM     | 1041.1  | BUY      | BUY      |     6   |     0 |
+| GROWW      |  248.95 | BUY      | BUY      |     6   |     0 |
+| HAL        | 5380.5  | BUY      | BUY      |     4.5 |     2 |
