@@ -1,21 +1,28 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 25 Dec 2026, 19:47 IST
-**Why it is on the watchlist:** Score 6.9: 3M +25%, 6M +28%, fundamentals +3, news +0
+# The Indian Hotels Company Limited (INDHOTEL) - 02 Jan 2027, 02:28 IST
+**Why it is on the watchlist:** Score 6.9: 3M +30%, 6M +29%, fundamentals +3, news +0
 
-## Signal: **BUY**
-Score +6.0 (technical +3, fundamental +3, news +0 x1.5)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score +0.0 (technical -3, fundamental +3, news +0 x1.5)  Confidence: low (no AI analysis)
 
-**Price:** Rs880.0  | 1M -0.8% | 3M +18.3% | 1Y +23.9% | 3Y +103.5%
-**Yearly returns:** {'year_-1_to_-0': 23.9, 'year_-2_to_-1': -13.1}  | Max drawdown 3Y -36% | RSI 39
-**Trend:** price above 200-DMA; 52W range Rs568-921
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -15.9}  | Max drawdown 3Y -36% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs568-925
 
 ## Company
 The Indian Hotels Company Limited, together with its subsidiaries, owns, operates, and manages hotels, palaces and resorts in India and internationally. It operates through two segments: Hotel Services and Air and Institutional Catering. The company operates hotels under the Taj, Claridges Collection, SeleQtions, Atmanan, Brij, Tajsats, GATEWAY, Vivanta, Ginger, Tree of Life, amã Stays & Trails, Qmin, and Taj Sats brand names. It also provides trails, stays, restaurants, bars, clubs, spas, salons, food and beverages, and boutique services. The Indian Hotels Company Limited was founded in 1868 and is headquartered in Mumbai, India.
 
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
-**Valuation:** PE 56.66452 | P/B 9.183215 | ROE 0.16541 | D/E 22.018 | Analyst target 905.5714
+**Valuation:** PE 58.660656 | P/B 9.506715 | ROE 0.16541 | D/E 22.018 | Analyst target 905.5714
 
-## New headlines this run (2)
-- [general] [Lemon Tree Hotels Expands Maharashtra Portfolio to 33 Properties - Indian Retailer](https://news.google.com/rss/articles/CBMiugFBVV95cUxPV3JIa3N6UnZHNkdVRC1PemlrWVNrSzl3RFlJVzlUTm1OZHF1ek1UazdiU1dBNVhaS05sUERSRmstblRFcGVWSDJzRTJRdk5HeWxXX3RoX21FRjB3dndlMS1EMDNqOE1hcXU4TUpsT19OOHBHWHdDcUhyQkZ6NDNxdUdmcFpDYllCc3BpODA0RDJwcnVOUXFzaHhiY1dpdjl1ZU9kQ2xwYUV4Vk5vcndGdl9FRm1WallOd0E?oc=5) - Indian Retailer
-- [products] [Accor Enter Into A Strategic Agreement with Adani Realty, Adding Four Hotels To its Portfolio - Indian Retailer](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ0NsY3VjWF96QWZTTFpFUzBhNHNKRjdNOUlyYlpHNVlNN1lnTGtWZGszQmk3RzNMQl9kRm51VEIxa2lGZWJpTnpCRVozaGVPb3dmWTBWNnFHQUtWZXlQa2c4LUl0T2kyc1E2S0tRNkJNX2RIQndnb1NXc1NQSVlCMGV3Tl9NX2NVQnFEM05qZkxza3FYaVBKck1zV2xub0wxbndhMHRnSFh0V251SFJJdTlGNE1PMVUtWXZmZkUzTHdiWDNzNWRDSFFlS1c2REU?oc=5) - Indian Retailer
+## New headlines this run (9)
+- [general] [IHCL Opens Taj Yelahanka in Bengaluru as Its 400th Hotel - https://safariindia.com/](https://news.google.com/rss/articles/CBMia0FVX3lxTE9uLTZnQmpsMEtTZU9MVVlyWnE1V1BfQ19tSFpGeERQSmlaOXU2M2twcFk3QXJIWkY4ZTZoNS01Zk5oa3JGLXFKZzhvd0V3bFVVUFo2eXpoV2IwSVUxUzNZaUgtajk5MWhNaG5V?oc=5) - https://safariindia.com/
+- [general] [Dhaval Barot building Mumbai's luxury from the drawing board - Forbes India](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNkhBOS1kay1hZVR6SG1lNTdYNWJKQ0N1TmFSdHVVdzFuNFlTYkxVVlZMVDg2YnhxTW9ZLUVobk1Ibi1xUnVfYVAxeUpFdS1iNEtpS0xKNDVxTENWWkpaRVhkR0FPd2VhQndHLVptZi04SWd5SnBPVzdyZ01GM1dqOG5HWWEweHRoRGFKOWljUW1TaG4xOFZTcWhOTXdIRVVhRW9pdFR6UVE5ZUc0TFNjZEpWRWFOZENhSHMwX0RGSDk4VEVTbWZNa9IBzgFBVV95cUxNWVk1SnI5UzFFbEFhNGVNSHhzeHFpSV9EZWg5RGhqOENfUVFUMFAtenRENFJjQk5xRW0xTS1kcXQ0OTZiWG5fT014bjV1SmIydXZsQ3BHc0NzYjg5ZDEtWURYeWZIQ3hGTkhLUTZ2MzBkN1ZManRGWHdwSml1Z3p3cmhpZXFiTFRBbnhsaTR1WXQ0bTVzcV8tRnk5bG52SkVmMEw1bUpjTV9BVkIybkV6NFR5MXlrT3A1VF9NdENUSWZQYmV1cmZ5eVVYN3VTQQ?oc=5) - Forbes India
+- [general] [IHCL Signs 50-Key Tree of Life Resort in Kunkeshwar, Maharashtra - Hotelier Buzz](https://news.google.com/rss/articles/CBMifkFVX3lxTFBkMVY4QU85c21yLVI5UmZKcGJuSlluZDgwaF9zU3ZRbTY5aUFvVThvRWFuY09WR3BHMzZYSkxMelBWWjhtdUpBa0VfLWNPUWpLQllYV08xeU5ndTZickVPNXUzNzFZci1fWmNEalhic0hIeVo5VjVQSjJRREd2UQ?oc=5) - Hotelier Buzz
+- [deals] [Indian Hotels Sees Demand Outpacing Supply In 2027 With Near 90% Goa Occupancy - Sahi](https://news.google.com/rss/articles/CBMipgFBVV95cUxPczh1UjY5RHp2cmtNTUl3WkVHeU9kR0duQjVkcVkwTlRNTjc2aUV2R2I0SEJjSC02R1doaTE2VHBLRnlhNGtCdkhiQXE5cVk4MnRONEJxdTRBUWNIcFRxMllVVUZQOHJFRnctMHcyM0F0aHN6WjZhQUpYT0Ffcm1uRkdqbDF3TjZOT0pTdXJ6cjc4SkM0aDEwd2ZmZXdtZ1Z2dGJKcDBR?oc=5) - Sahi
+- [deals] [IHCL Signs A Tree Of Life Resort In Kunkeshwar, Sindhudurg - HospiBuz](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUF9BaVI1ZHgtN25OZWpVWXNkVzZWUUdHbjhVUFZlckR1LXMzbTZ1Z1FDY2d5RUJnZXNlOWhreFFMWDBZU0x1UlNteXcxMTZvMjBnTTl5eEw3aHQxVnIySEk1VUliU3BVVnpOMkc2QzVMU2xINWdacFpUODB6RWJodHZ5S2lheHdpRFp4aFQtdHB0QnBiRXBabnFvNmlaUEVLOEF2T0MzaEs?oc=5) - HospiBuz
+- [deals] [IHCL Announces New Leadership Elevation - https://safariindia.com/](https://news.google.com/rss/articles/CBMidEFVX3lxTE90Vm5MS0ZuZ3Z1bjFpRUp2SlF2Q3VQTmwxNjN5UVM5YVpYeVRKaWFsaHVXZVVJcjFuR2VHZlBrVDBZVXh6V2x5em51akdHNFZGSkhrekI0M3BLVC01MHBLYU9rTWxyajVDWURHWmZUTFhMYVdt?oc=5) - https://safariindia.com/
+- [products] [IHCL SIGNS A TREE OF LIFE RESORT IN KUNKESHWAR, SINDHUDURG - The Indian Hotels Company Limited (IHCL)](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRGdWOUw4VG9oWHYwWEg5S2wzOTh0VXRKM29nZ3NDQkpqNld2czVsOHNFSjVtWkstZF80VGg0UXlQSzBkODJiOEFCT3k2YnQ3MGZHQlZMMVRvVkRvcXhZOFAwTUN2NkZheFcxeHZDRXBCS1V6QzBZRVViS2ROcEhZWER3Z01NMXFSTmZ5OTc4ZXY4b0ZqeVZyZw?oc=5) - The Indian Hotels Company Limited (IHCL)
+- [products] [IHCL Launches Rambha Estate, Chilika Lake in Odisha - Indian Retailer](https://news.google.com/rss/articles/CBMipwFBVV95cUxOc1h6N0FOZk1xazNuSmJWTG95SDVUSkswTmhxbWp5aGx4LWxlMlFXRFA1SEQ5S1RDV2MyUEpuWW95TE51WU9nMzIwNUFvU1dFRlQtdXY2SlZDNmhoNWtVS1Zzd1JkTHdYdnh6TnlLQ3hBS2lMVlY0OUZSQlRBQUZsOTd5ZldKZ1RudFRPak1xYS0xc0I5SW1kbXRCNmtjUDBxWWRhLVRJQQ?oc=5) - Indian Retailer
+- [management_regulatory] [Goa hotels report over 90% occupancy as Christmas, New Year demand lifts festive economy - ET TravelWorld](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNHBHdmRrYWtUZll4c25tUllIZDRuN3B3NWtJR0h5eFdfQ2RkamxDVi1RQUJqNUluTDN6Y1FwQl9OaHZXdERycVUwSWlNUFA2d1RVa3F2YVBUWTNYVjIxZVprQ2NsOWxORnVCS3FONFVpMzVQbGRVZWRNenk4RG8tLThuMmhlNFlwTGYyMTRpOVdkUEprR3ZhUnEzYmJ5UlMycHFud2tCRS1PYzFuOVIyWUtxRm9qLVJZdmZOVTlSMUJZd2t4NDFrUk9oT3RFanExUFduRjF4bVN5OFpqWW1nblBCRVZaN2Z6WEhGdlRraFJwMGxwRmhn0gH8AUFVX3lxTFB2eUpYX2dZLTBDdzh3enVOWlhheXoxMVBjVk1JUEFEZ2xWcEVaTndCd0UzcDRMdm1RT1BZNUZaWE5LN2V2Z3U1ZGZfNlF4SWkzY1ZGaV9fTVlTVzlhcG8zRjJUNS0zbkNzX0dkeWZHWW9qa21jVzVOOVQwUm5yZXRIRHVMWEdOT3FkS1lLYlNRa2tubEl1a3ZLSEdaYWhUTkJ3UUxJNUk1OEdyZDU3RktkY2lVdlljX1ZJWUozc2hZNVJuV0oxQ0FyamhnNkpMU1V1UmZESGV3bi1wMnNPWkpnQkFVNG5YTVJ5UUd6Z0JVUzNfeWszQTQ0MUxDZQ?oc=5) - ET TravelWorld
 
 _Automated research, not financial advice._
